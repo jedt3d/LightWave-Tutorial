@@ -12,13 +12,23 @@
 |---|---|---|---|
 | แท่นวาง | 200 x 140 x 40 mm | คอนกรีต | Box, Chamfer |
 | ลูกบิด | เส้นผ่านศูนย์กลาง 50 mm หนา 30 mm | หน้าโลหะขัดลาย (anisotropic) และขอบโลหะขัดเงา | Lathe, Chamfer, Boolean |
-| แก้วน้ำ | ปากกว้าง 75 mm สูง 95 mm ผนัง 3 mm | แก้ว | Lathe แบบมีผนังในและนอก |
-| กล่องมีฝา | 60 x 60 x 45 mm | พลาสติก | Fillet Corners, Extrude, Boolean, Rounder |
-| ยางลบ | 55 x 22 x 12 mm | ยางที่แสงซึมผ่าน (SSS) | Subpatch |
+| แก้วน้ำ | กว้าง 80 mm สูง 90 mm ผนัง 3 mm ก้นหนา 14 mm | แก้ว | Lathe แบบมีผนังในและนอก |
+| กล่องมีฝา | 80 x 65 x 30 mm | พลาสติก | Fillet Corners, Extrude, Boolean, Rounder |
+| ยางลบ | 55 x 25 x 14 mm | ยางที่แสงซึมผ่าน (SSS) | Subpatch |
 
 ขนาดเป็นค่าที่กำหนดเองเพื่อให้ได้สัดส่วนสมจริง ไม่ได้วัดจากของจริง
 
-ภาพอ้างอิงของลูกบิด: [ปุ่ม selector ของแอมป์ Marantz Model 1040](https://commons.wikimedia.org/wiki/File:Input_selector_and_tape_monitor_knobs_on_Marantz_Model_1040_audio_amplifier.jpg) ถ่ายโดย liwi.s สัญญาอนุญาต CC BY-SA 2.0 เห็นลายขัดแบบวงกลมบนหน้าปุ่มและลายขัดแบบเส้นตรงบนแผงในภาพเดียว อีกสี่ชิ้นยังไม่ได้เลือกภาพ
+### ภาพอ้างอิง
+
+| ชิ้นงาน | ภาพ | ผู้ถ่ายและสัญญาอนุญาต | ดูอะไรจากภาพ | ไม่ทำตามภาพ |
+|---|---|---|---|---|
+| แท่นวาง | [ม้านั่งคอนกรีต](https://commons.wikimedia.org/wiki/File:Bancurbain.jpg) | Patrick.charpiat (Commons สันนิษฐานจากผู้อัปโหลด), CC BY-SA 2.5 | ขอบมน ผิวเป็นเม็ด สีไม่สม่ำเสมอ | ทรงม้านั่ง ใช้แค่แผ่นบน |
+| ลูกบิด | [ปุ่ม selector ของแอมป์ Marantz 1040](https://commons.wikimedia.org/wiki/File:Input_selector_and_tape_monitor_knobs_on_Marantz_Model_1040_audio_amplifier.jpg) | liwi.s, CC BY-SA 2.0 | แถบแสงบนหน้าปุ่ม ขอบลบมุม ร่องชี้ตำแหน่ง | ตัวอักษรบนแผง |
+| แก้วน้ำ | [แก้ววิสกี้](https://commons.wikimedia.org/wiki/File:Vaso_para_whisky.jpg) | Jorge Barrios, public domain | ก้นหนา เส้นดำและขาวที่ขอบแก้ว แสงแบบสตูดิโอ | โลโก้ (เครื่องหมายการค้า) และหน้าตัดที่อาจไม่กลมสนิท |
+| กล่องมีฝา | [กล่องอาหารพลาสติก](https://commons.wikimedia.org/wiki/File:Broodtrommel.jpg) | Ibu, CC BY-SA 4.0 | มุมโค้งกว้าง ผนังบาง บ่ารับฝา เงาสะท้อนแบบกึ่งด้าน | ตัวล็อกและภาพบนฝา |
+| ยางลบ | [ยางลบสามก้อน](https://commons.wikimedia.org/wiki/File:Gommes.jpg) | GommeMagique, CC BY-SA 4.0 | ก้อนขาวล่างสุด ขอบมนนุ่ม ด้านข้างลาด | รอยเปื้อนและยางลบสองสี |
+
+ก่อนนำภาพขึ้นเว็บ ต้องใส่ชื่อผู้ถ่ายและลิงก์สัญญาอนุญาต และตัดโลโก้บนแก้วกับภาพบนฝากล่องออก
 
 ## หลักการ: ทิ้งอะไร ใช้อะไรแทน
 
@@ -121,5 +131,5 @@
 - ตำแหน่งเมนูของ Advanced Bevel และ XAtlas UV ใน Modeler (คู่มือไม่ได้ระบุ)
 - ต้องต่อ node ตัวไหนเข้า Projection จึงได้ลายขัดแบบวงกลมบนหน้าลูกบิด
 - RiPR2 แสดง Anisotropy, SSS และการหักเหได้ตรงกับ render จริงแค่ไหน ถ้าไม่ตรงให้ใช้ VPR
-- ค่า Distance ของ SSS ที่เหมาะกับยางลบขนาด 12 mm
+- ค่า Distance ของ SSS ที่เหมาะกับยางลบหนา 14 mm
 - GPU denoiser หน้าคู่มือยังอ้าง OptiX 6.5 ซึ่งน่าจะเก่ากว่าของจริง

@@ -1,7 +1,6 @@
 /* Additions for lw3d. style.css, app.js and fonts/ are unchanged copies of the electronics repair tutorial theme. */
 .icon{width:112px;height:auto;flex:none;display:block;color:var(--muted)}
 .contents li .row{display:grid;grid-template-columns:112px 1fr auto;gap:28px;align-items:center;padding:20px 0;border-top:1px solid var(--rule)}
-.contents .soon .icon{opacity:.55}
 .contents .soon b{color:var(--muted)}
 .contents .min a{color:inherit}
 .bar .menu-panel li>span{display:flex;gap:10px;padding:6px 0;color:var(--muted)}

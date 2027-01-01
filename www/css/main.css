@@ -60,7 +60,7 @@ h1, h2, h3 { line-height: 1.35; text-wrap: balance; }
 /* Article */
 .story { max-width: calc(var(--measure) + 48px); margin: 0 auto; padding: 56px 24px 0; }
 .story h1 { margin: 0 0 12px; font-size: clamp(30px, 6vw, 42px); letter-spacing: -0.015em; }
-.lede { margin: 0 0 28px; color: var(--muted); font-size: 21px; line-height: 1.5; }
+.lede { margin: 0 0 28px; color: var(--muted); font-size: 21px; line-height: 1.5; text-wrap: balance; }
 .story > header .byline { padding: 14px 0; border-block: 1px solid var(--line); }
 .status { margin: 24px 0 0; color: var(--muted); font-size: 14px; }
 .prose { margin-top: 32px; font: 400 19px/1.8 var(--serif); }
@@ -71,7 +71,7 @@ h1, h2, h3 { line-height: 1.35; text-wrap: balance; }
 .prose h3 { font-size: 20px; }
 .prose a { text-underline-offset: 4px; text-decoration-thickness: 1px; }
 .prose blockquote { margin: 0 0 1.5em; padding-left: 20px; border-left: 3px solid var(--ink); font-style: italic; }
-.prose code { font: .82em/1.5 ui-monospace, Consolas, Menlo, monospace; background: #f2f2f2; border-radius: 3px; padding: .15em .4em; }
+.prose code { font: .88em/1.5 ui-monospace, Consolas, Menlo, monospace; background: #f2f2f2; border-radius: 3px; padding: .15em .4em; }
 .prose pre { overflow-x: auto; margin: 0 0 1.5em; padding: 20px; background: var(--wash); border: 1px solid var(--line); border-radius: 4px; font-size: 16px; }
 .prose pre code { background: none; padding: 0; }
 .prose table { display: block; overflow-x: auto; margin: 0 0 1.5em; border-collapse: collapse; font: 400 15px/1.55 var(--sans); }

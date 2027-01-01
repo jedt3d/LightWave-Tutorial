@@ -1,0 +1,24 @@
+---
+permalink: /feed.xml
+sitemap: false
+---
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="{{ site.lang }}">
+  <title>{{ site.title | append: " | " | append: site.tagline | xml_escape }}</title>
+  <subtitle>{{ site.description | xml_escape }}</subtitle>
+  <id>{{ '/' | absolute_url }}</id>
+  <link href="{{ '/' | absolute_url }}"/>
+  <link rel="self" type="application/atom+xml" href="{{ '/feed.xml' | absolute_url }}"/>
+  {%- assign stories = site.tutorials | sort: "date" | reverse %}
+  <updated>{{ stories.first.date | date_to_xmlschema }}</updated>
+  <author><name>{{ site.author | xml_escape }}</name></author>
+  {%- for story in stories limit: 20 %}
+  <entry>
+    <title>{{ story.title | xml_escape }}</title>
+    <id>{{ story.url | absolute_url }}</id>
+    <link href="{{ story.url | absolute_url }}"/>
+    <updated>{{ story.date | date_to_xmlschema }}</updated>
+    <summary>{{ story.description | xml_escape }}</summary>
+  </entry>
+  {%- endfor %}
+</feed>

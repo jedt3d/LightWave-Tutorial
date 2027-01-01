@@ -1,4 +1,4 @@
-<figure{% if include.wide %} class="wide"{% endif %}>
+<figure class="fig">
   <img src="{{ '/content/images/' | append: include.src | relative_url }}" alt="{{ include.alt | escape }}" loading="lazy">
   {% if include.caption %}<figcaption>{{ include.caption }}</figcaption>{% endif %}
 </figure>

@@ -18,4 +18,8 @@
 
 `CLAUDE.md`, `LICENSE`, `README.md` และ `.github/` ต้องอยู่ที่ root เพราะเครื่องมือค้นหาจากตรงนั้น
 
+แผนคอร์ส: [content/docs/tutorial-plan.md](content/docs/tutorial-plan.md)
+
 วิธีเขียนและเผยแพร่บทความ: [content/docs/publishing.md](content/docs/publishing.md)
+
+ฟอนต์ Trirong และ IBM Plex ใช้สัญญาอนุญาต SIL Open Font License 1.1 (ดู `www/theme/fonts/`)

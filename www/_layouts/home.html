@@ -1,0 +1,35 @@
+---
+layout: default
+---
+{%- assign course = site.data.course -%}
+{%- assign total = 0 -%}
+{%- for g in course.groups -%}{%- assign total = total | plus: g.lessons.size -%}{%- endfor -%}
+<main id="main">
+<header class="cover">
+  <h1>{{ site.tagline | escape }}</h1>
+  <p class="dek">{{ site.description | escape }}</p>
+  <p class="meta"><span>{{ total }} บท</span>{% for fact in course.facts %}<span>{{ fact | escape }}</span>{% endfor %}</p>
+</header>
+<div class="contents">
+{{ content }}
+<section>
+  <h2>อ่านก่อนเริ่ม</h2>
+  <ol>
+  {%- for doc in site.tutorials -%}{%- unless doc.lesson %}
+    <li><a href="{{ doc.url | relative_url }}">{% include icon.html name=doc.icon %}<div><b>{{ doc.title | escape }}</b><p>{{ doc.description | escape }}</p></div><span class="min">{% include read-time.html html=doc.content %}</span></a></li>
+  {%- endunless -%}{%- endfor %}
+  </ol>
+</section>
+{% for g in course.groups %}
+<section>
+  <h2>{{ g.title | escape }}</h2>
+  <ol>
+  {%- for lesson in g.lessons -%}
+  {%- assign doc = site.tutorials | where: "lesson", lesson.number | first %}
+    {% if doc %}<li><a href="{{ doc.url | relative_url }}">{% else %}<li class="soon"><div class="row">{% endif %}{% include icon.html name=lesson.icon %}<div><b><span class="chno">บทที่ {{ lesson.number }}</span> {{ lesson.title | escape }}</b><p>{{ lesson.dek | escape }}</p></div><span class="min">{% if doc %}{% include read-time.html html=doc.content %}{% else %}กำลังเขียน{% endif %}</span>{% if doc %}</a></li>{% else %}</div></li>{% endif %}
+  {%- endfor %}
+  </ol>
+</section>
+{% endfor %}
+</div>
+</main>

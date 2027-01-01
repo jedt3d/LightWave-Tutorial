@@ -19,15 +19,14 @@ www/ (theme)            ─┘          (.github/workflows/pages.yml)
    ---
    title: ตั้งโปรแกรมให้พร้อม
    description: หนึ่งประโยค ใช้เป็นคำโปรยใต้ชื่อเรื่องและบนหน้าแรก
-   topic: บทที่ 0
+   icon: workspace
    date: 2027-01-03
    order: 1
    lesson: 0
    lw_version: "2026.0"
    tested: false
-   project: candy-jar
+   project: material-study
    image: /content/images/setup-workspace/cover.jpg
-   image_alt: คำบรรยายภาพสำหรับผู้ที่มองไม่เห็นภาพ
    sources:
      - { title: ชื่อหน้าคู่มือ, url: "https://docs.lightwave3d.com/2026/..." }
    ---
@@ -44,7 +43,9 @@ www/ (theme)            ─┘          (.github/workflows/pages.yml)
 | `tested` | ใช่ | เป็น `true` เมื่อทำซ้ำในโปรแกรมครบทุกขั้นตอนแล้ว ถ้าไม่ใช่ เว็บจะแสดงข้อความแจ้งผู้อ่าน |
 | `lw_version` | ควรมี | เวอร์ชันที่เขียนอ้างอิง |
 | `project` | ไม่ | ชื่อโฟลเดอร์ใน `assets/` เพื่อแสดงลิงก์ไปไฟล์โปรเจกต์ |
-| `image`, `image_alt` | ไม่ | ภาพหน้าปก |
+| `icon` | ควรมี | ภาพเล็กข้างชื่อบท เลือกชื่อจาก `www/_includes/icon.html` |
+| `topic` | เฉพาะบทที่ไม่มี `lesson` | ข้อความเหนือชื่อเรื่อง |
+| `image` | ไม่ | ภาพที่แสดงเมื่อแชร์ลิงก์ |
 | `sources` | ควรมี | หน้าคู่มือที่ใช้อ้างอิง |
 
 ยังไม่พร้อมขึ้นเว็บ ให้ใส่ `published: false` แต่ repo นี้เป็น public คนอื่นยังอ่านไฟล์ต้นฉบับบน GitHub ได้
@@ -57,7 +58,28 @@ www/ (theme)            ─┘          (.github/workflows/pages.yml)
 {% include figure.html src="setup-workspace/menu.png" alt="หน้าต่าง Configure Menus" caption="เพิ่มแท็บ Modern" %}
 ```
 
-เพิ่ม `wide=true` ถ้าต้องการให้ภาพกว้างกว่าคอลัมน์ข้อความ
+## กล่องข้อความ
+
+ใส่ `markdown="1"` เพื่อให้ Markdown ข้างในทำงาน และเว้นบรรทัดหลังหัวกล่อง
+
+```html
+<aside class="note" markdown="1">
+<p class="box-title">หัวข้อกล่อง</p>
+
+เนื้อหา
+</aside>
+```
+
+| class | ใช้เมื่อ |
+|---|---|
+| `note` | หมายเหตุ |
+| `analogy` | เปรียบเทียบให้เห็นภาพ หัวกล่องใช้ `<p class="mini">` |
+| `danger` | คำเตือนที่พลาดแล้วงานเสีย |
+| `key` | สรุปท้ายบท ใช้กับ `<section>` |
+
+## แก้หน้าตาเว็บ
+
+theme มาจากเว็บ "ก่อนเป็นช่างซ่อมบอร์ด" ไฟล์ `style.css`, `app.js` และ `fonts/` ใน `www/theme/` เป็นสำเนาที่ไม่ได้แก้ ถ้าต้นฉบับเปลี่ยนให้คัดลอกมาทับได้เลย ส่วนที่เพิ่มสำหรับเว็บนี้อยู่ใน `www/theme/site.css`
 
 ## เขียนจากหน้าเว็บ GitHub
 

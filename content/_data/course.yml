@@ -1,13 +1,24 @@
-# Course outline shown on the home page.
+# Course outline shown on the home page and in the menu.
 # A lesson becomes a link once a file in content/_tutorials/ has the same `lesson` number.
-title: โหลลูกกวาด
-description: โปรเจกต์เดียวจบทั้งคอร์ส ตั้งแต่ปั้นโมเดลจนได้ภาพ render
-lessons:
-  - { number: 0, title: ตั้งโปรแกรมให้พร้อม, tools: "Ctrl+Space, เมนู, คีย์ลัด, Workspaces" }
-  - { number: 1, title: ปั้นโหลและฝา, tools: "Lathe, Subpatch, Advanced Bevel" }
-  - { number: 2, title: "เชือก ฉลาก และลูกกวาด", tools: "Cable Maker, XAtlas UV" }
-  - { number: 3, title: Material แบบ PBR, tools: "Principled BSDF, RiPR2" }
-  - { number: 4, title: ใส่ลูกกวาดด้วยฟิสิกส์, tools: "Advanced Placement, Surface Wrap" }
-  - { number: 5, title: แสงและกล้อง, tools: "Environment Light, HDRI, Area Light" }
-  - { number: 6, title: Render ภาพนิ่ง, tools: "Buffers, GPU denoiser, EXR" }
-  - { number: 7, title: ช็อตเคลื่อนไหว, tools: "Graph Editor, Asset Browser" }
+# `icon` is a name in www/_includes/icon.html.
+facts: [โมเดล 5 ชิ้น, วัสดุ 6 แบบ, ภาพ product shot 1 ภาพ]
+groups:
+  - title: เตรียมโปรแกรม
+    lessons:
+      - { number: 0, icon: workspace, title: ตั้งโปรแกรมให้พร้อม, dek: "ค้นคำสั่งด้วย Ctrl+Space แล้วจัดเมนู คีย์ลัด และหน้าจอให้เหมาะกับงาน" }
+  - title: ปั้นโมเดล 5 ชิ้น
+    lessons:
+      - { number: 1, icon: block, title: แท่นคอนกรีต, dek: "เริ่มจากกล่องหนึ่งใบ ตั้งขนาดจริง และลบมุมให้รับแสง" }
+      - { number: 2, icon: knob, title: ลูกบิดอะลูมิเนียม, dek: "หมุนเส้นเป็นทรงด้วย Lathe ลบขอบ แล้วเจาะร่องชี้ตำแหน่งด้วย Boolean" }
+      - { number: 3, icon: tumbler, title: แก้วน้ำ, dek: "Lathe อีกครั้ง คราวนี้ต้องมีผนังในและนอก เพราะแก้วต้องหนาจริงแสงจึงหักเหถูก" }
+      - { number: 4, icon: box, title: กล่องพลาสติกมีฝา, dek: "มุมโค้งแบบงานฉีดพลาสติก ใช้ Fillet Corners, Extrude และ Rounder" }
+      - { number: 5, icon: eraser, title: ยางลบ, dek: "รู้จัก Subpatch กับรูปทรงที่ง่ายที่สุด และคุมความคมของขอบด้วยเส้นตัด" }
+  - title: ใส่วัสดุ
+    lessons:
+      - { number: 6, icon: ball-plastic, title: พลาสติกและคอนกรีต, dek: "พื้นฐาน Principled BSDF: สี ความหยาบ เงาสะท้อน และผิวขรุขระ" }
+      - { number: 7, icon: ball-metal, title: โลหะเงาและโลหะขัดลาย, dek: "โลหะขัดเงา รอยขีดข่วนละเอียด และเงาสะท้อนแบบ anisotropic" }
+      - { number: 8, icon: ball-glass, title: แก้วและยางที่แสงซึมผ่าน, dek: "การหักเหของแก้ว และ subsurface scattering ที่ขึ้นกับขนาดจริงของชิ้นงาน" }
+  - title: ถ่ายภาพสินค้า
+    lessons:
+      - { number: 9, icon: studio, title: จัดฉาก แสง และกล้อง, dek: "วางห้าชิ้นในฉากเดียว จัดไฟแบบสตูดิโอ และเลือกระยะเลนส์" }
+      - { number: 10, icon: picture, title: Render ภาพนิ่ง, dek: "หาต้นเหตุของ noise จาก buffer แก้เฉพาะจุด แล้วบันทึกเป็น EXR" }

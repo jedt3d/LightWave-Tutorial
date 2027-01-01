@@ -1,0 +1,13 @@
+# Course outline shown on the home page.
+# A lesson becomes a link once a file in content/_tutorials/ has the same `lesson` number.
+title: โหลลูกกวาด
+description: โปรเจกต์เดียวจบทั้งคอร์ส ตั้งแต่ปั้นโมเดลจนได้ภาพ render
+lessons:
+  - { number: 0, title: ตั้งโปรแกรมให้พร้อม, tools: "Ctrl+Space, เมนู, คีย์ลัด, Workspaces" }
+  - { number: 1, title: ปั้นโหลและฝา, tools: "Lathe, Subpatch, Advanced Bevel" }
+  - { number: 2, title: "เชือก ฉลาก และลูกกวาด", tools: "Cable Maker, XAtlas UV" }
+  - { number: 3, title: Material แบบ PBR, tools: "Principled BSDF, RiPR2" }
+  - { number: 4, title: ใส่ลูกกวาดด้วยฟิสิกส์, tools: "Advanced Placement, Surface Wrap" }
+  - { number: 5, title: แสงและกล้อง, tools: "Environment Light, HDRI, Area Light" }
+  - { number: 6, title: Render ภาพนิ่ง, tools: "Buffers, GPU denoiser, EXR" }
+  - { number: 7, title: ช็อตเคลื่อนไหว, tools: "Graph Editor, Asset Browser" }

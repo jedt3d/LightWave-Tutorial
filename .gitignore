@@ -1,0 +1,26 @@
+# Jekyll build output
+www/_site/
+www/vendor/
+www/.bundle/
+www/Gemfile.lock
+.jekyll-cache/
+.jekyll-metadata
+.sass-cache/
+
+# LightWave: license keys must never be committed
+*.lwk
+*.LWK
+license.key
+LICENSE.KEY
+
+# LightWave: regenerated output (publish finished images through content/images/)
+assets/*/Renders/*
+assets/*/Previews/*
+assets/*/Backup/*
+assets/*/Radiosity/*
+!assets/*/*/.gitkeep
+
+# Local tools and OS
+.claude/settings.local.json
+Thumbs.db
+.DS_Store

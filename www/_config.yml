@@ -1,0 +1,50 @@
+# Run Jekyll from www/. The source is the repository root, so articles can live in content/.
+source: ..
+destination: _site
+layouts_dir: www/_layouts
+includes_dir: www/_includes
+data_dir: content/_data
+collections_dir: content
+
+title: lw3d
+tagline: เรียน LightWave 3D 2026 แบบเริ่มใหม่
+description: บทเรียน LightWave 3D 2026 ภาษาไทย เน้นเครื่องมือและ workflow ยุคใหม่ ไม่ยึดติดกับวิธีของเวอร์ชันเก่า
+lang: th
+locale: th_TH
+timezone: Asia/Bangkok
+author: Worajedt Sitthidumrong
+
+url: https://jedt3d.github.io
+baseurl: /LightWave-Tutorial
+repository_url: https://github.com/jedt3d/LightWave-Tutorial
+
+collections:
+  tutorials:
+    output: true
+    permalink: /tutorials/:name/
+    sort_by: order
+
+defaults:
+  - scope: { path: "", type: tutorials }
+    values: { layout: article }
+
+feed:
+  collections:
+    tutorials:
+      path: /feed.xml
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+exclude:
+  - CLAUDE.md
+  - README.md
+  - LICENSE
+  - assets
+  - content/docs
+  - www/Gemfile
+  - www/Gemfile.lock
+  - www/vendor
+  - www/_site

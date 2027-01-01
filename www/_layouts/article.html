@@ -1,0 +1,48 @@
+---
+layout: default
+---
+<article class="story">
+  <header>
+    {% if page.topic %}<p class="topic">{{ page.topic }}</p>{% endif %}
+    <h1>{{ page.title }}</h1>
+    {% if page.description %}<p class="lede">{{ page.description }}</p>{% endif %}
+    <div class="byline">
+      <span>{{ page.author | default: site.author }}</span>
+      <span>{% include read-time.html html=content %}</span>
+      <span>{% include date-th.html date=page.date %}</span>
+      {% if page.lw_version %}<span>LightWave {{ page.lw_version }}</span>{% endif %}
+    </div>
+  </header>
+
+  {% if page.image %}
+  <figure class="wide"><img src="{{ page.image | relative_url }}" alt="{{ page.image_alt | escape }}"></figure>
+  {% endif %}
+
+  {% unless page.tested %}
+  <p class="status">บทความนี้เรียบเรียงจากคู่มือทางการ ยังไม่ได้ทดลองทำซ้ำในโปรแกรมทุกขั้นตอน</p>
+  {% endunless %}
+
+  <div class="prose">
+    {{ content }}
+  </div>
+
+  {% if page.project %}
+  <p class="project"><a href="{{ site.repository_url }}/tree/main/assets/{{ page.project }}">เปิดไฟล์โปรเจกต์ของบทนี้</a></p>
+  {% endif %}
+
+  {% if page.sources %}
+  <section class="sources">
+    <h2>อ้างอิง</h2>
+    <ul>{% for s in page.sources %}<li><a href="{{ s.url }}">{{ s.title }}</a></li>{% endfor %}</ul>
+  </section>
+  {% endif %}
+
+  <p class="edit"><a href="{{ site.repository_url }}/edit/main/content/{{ page.path }}">แก้ไขหน้านี้บน GitHub</a></p>
+
+  {% if page.previous or page.next %}
+  <nav class="pager" aria-label="บทก่อนหน้าและบทถัดไป">
+    {% if page.previous %}<a href="{{ page.previous.url | relative_url }}"><small>ก่อนหน้า</small>{{ page.previous.title }}</a>{% endif %}
+    {% if page.next %}<a class="next" href="{{ page.next.url | relative_url }}"><small>ถัดไป</small>{{ page.next.title }}</a>{% endif %}
+  </nav>
+  {% endif %}
+</article>

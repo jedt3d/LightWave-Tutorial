@@ -1,0 +1,43 @@
+---
+layout: default
+permalink: /
+---
+<section class="intro">
+  <h1>{{ site.tagline }}</h1>
+  <p>{{ site.description }}</p>
+</section>
+
+<div class="columns">
+  <section class="feed" aria-label="บทความ">
+    {% assign stories = site.tutorials | sort: "date" | reverse %}
+    {% for story in stories %}
+    <article class="card">
+      <div>
+        {% if story.topic %}<p class="topic">{{ story.topic }}</p>{% endif %}
+        <h2><a href="{{ story.url | relative_url }}">{{ story.title }}</a></h2>
+        <p>{{ story.description }}</p>
+        <div class="byline">
+          <span>{% include date-th.html date=story.date %}</span>
+          <span>{% include read-time.html html=story.content %}</span>
+        </div>
+      </div>
+      {% if story.image %}<img src="{{ story.image | relative_url }}" alt="" loading="lazy">{% endif %}
+    </article>
+    {% endfor %}
+  </section>
+
+  <aside id="course" aria-labelledby="course-title">
+    {% assign course = site.data.course %}
+    <h2 id="course-title">คอร์ส: {{ course.title }}</h2>
+    <p>{{ course.description }}</p>
+    <ol>
+      {% for lesson in course.lessons %}
+      {% assign doc = site.tutorials | where: "lesson", lesson.number | first %}
+      <li value="{{ lesson.number }}">
+        {% if doc %}<a href="{{ doc.url | relative_url }}">{{ lesson.title }}</a>{% else %}<span>{{ lesson.title }}</span> <em>กำลังเขียน</em>{% endif %}
+        <small>{{ lesson.tools }}</small>
+      </li>
+      {% endfor %}
+    </ol>
+  </aside>
+</div>

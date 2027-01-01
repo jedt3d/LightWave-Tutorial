@@ -1,0 +1,4 @@
+{%- comment -%} Thai has no spaces between words, so estimate from characters: about 900 per minute. {%- endcomment -%}
+{%- assign chars = include.html | strip_html | strip_newlines | size -%}
+{%- assign minutes = chars | divided_by: 900.0 | ceil | at_least: 1 -%}
+อ่าน {{ minutes }} นาที

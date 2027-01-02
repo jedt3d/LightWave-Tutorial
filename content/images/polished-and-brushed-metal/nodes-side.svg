@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 262" font-family="sans-serif" role="img"><title>Knob side node graph</title><rect width="100%" height="100%" fill="#f6f4ef"/>
+<path d="M220 74 C270 74 280 152 330 152" fill="none" stroke="#c2410c" stroke-width="2.5"/><path d="M220 216 C270 216 280 204 330 204" fill="none" stroke="#c2410c" stroke-width="2.5"/><path d="M530 74 C580 74 550 74 600 74" fill="none" stroke="#c2410c" stroke-width="2.5"/>
+<rect x="20" y="24" width="200" height="68" rx="6" fill="#ffffff" stroke="#1f3a53" stroke-width="2"/><path d="M20 56 h200 v-26 a6 6 0 0 0 -6 -6 h-188 a6 6 0 0 0 -6 6 z" fill="#c9d6e2" stroke="#1f3a53" stroke-width="2"/><text x="32" y="46" font-size="17" font-weight="700" fill="#1b1b1b">Cylindrical (1)</text>
+<circle cx="220" cy="74" r="5" fill="#c2410c" stroke="#1f3a53"/><text x="208" y="79" font-size="16" fill="#1b1b1b" text-anchor="end">Projection</text>
+<rect x="20" y="114" width="200" height="120" rx="6" fill="#ffffff" stroke="#1f3a53" stroke-width="2"/><path d="M20 146 h200 v-26 a6 6 0 0 0 -6 -6 h-188 a6 6 0 0 0 -6 6 z" fill="#c9d6e2" stroke="#1f3a53" stroke-width="2"/><text x="32" y="136" font-size="17" font-weight="700" fill="#1b1b1b">Turbulence (1)</text>
+<circle cx="220" cy="164" r="5" fill="#ffffff" stroke="#1f3a53"/><text x="208" y="169" font-size="16" fill="#666666" text-anchor="end">Color</text>
+<circle cx="220" cy="190" r="5" fill="#ffffff" stroke="#1f3a53"/><text x="208" y="195" font-size="16" fill="#666666" text-anchor="end">Alpha</text>
+<circle cx="220" cy="216" r="5" fill="#c2410c" stroke="#1f3a53"/><text x="208" y="221" font-size="16" fill="#1b1b1b" text-anchor="end">Bump</text>
+<rect x="330" y="24" width="200" height="198" rx="6" fill="#ffffff" stroke="#1f3a53" stroke-width="2"/><path d="M330 56 h200 v-26 a6 6 0 0 0 -6 -6 h-188 a6 6 0 0 0 -6 6 z" fill="#c9d6e2" stroke="#1f3a53" stroke-width="2"/><text x="342" y="46" font-size="17" font-weight="700" fill="#1b1b1b">Principled BSDF</text>
+<circle cx="330" cy="74" r="5" fill="#ffffff" stroke="#1f3a53"/><text x="342" y="79" font-size="16" fill="#666666" text-anchor="start">Color</text>
+<circle cx="330" cy="100" r="5" fill="#ffffff" stroke="#1f3a53"/><text x="342" y="105" font-size="16" fill="#666666" text-anchor="start">Roughness</text>
+<circle cx="330" cy="126" r="5" fill="#ffffff" stroke="#1f3a53"/><text x="342" y="131" font-size="16" fill="#666666" text-anchor="start">Anisotropic</text>
+<circle cx="330" cy="152" r="5" fill="#c2410c" stroke="#1f3a53"/><text x="342" y="157" font-size="16" fill="#1b1b1b" text-anchor="start">Projection</text>
+<circle cx="330" cy="178" r="5" fill="#ffffff" stroke="#1f3a53"/><text x="342" y="183" font-size="16" fill="#666666" text-anchor="start">Normal</text>
+<circle cx="330" cy="204" r="5" fill="#c2410c" stroke="#1f3a53"/><text x="342" y="209" font-size="16" fill="#1b1b1b" text-anchor="start">Bump</text>
+<circle cx="530" cy="74" r="5" fill="#c2410c" stroke="#1f3a53"/><text x="518" y="79" font-size="16" fill="#1b1b1b" text-anchor="end">Material</text>
+<rect x="600" y="24" width="105" height="68" rx="6" fill="#ffffff" stroke="#1f3a53" stroke-width="2"/><path d="M600 56 h105 v-26 a6 6 0 0 0 -6 -6 h-93 a6 6 0 0 0 -6 6 z" fill="#c9d6e2" stroke="#1f3a53" stroke-width="2"/><text x="612" y="46" font-size="17" font-weight="700" fill="#1b1b1b">Surface</text>
+<circle cx="600" cy="74" r="5" fill="#c2410c" stroke="#1f3a53"/><text x="612" y="79" font-size="16" fill="#1b1b1b" text-anchor="start">Material</text>
+</svg>

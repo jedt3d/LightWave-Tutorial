@@ -1,6 +1,6 @@
 ---
-title: Render ภาพนิ่ง
-description: หาต้นเหตุของ noise จาก buffer แก้เฉพาะจุด แล้วบันทึกเป็น EXR
+title: เรนเดอร์ภาพนิ่ง
+description: หาว่า noise มาจากไหน แก้เฉพาะจุดนั้น แล้วบันทึกเป็น EXR
 icon: picture
 date: 2027-01-02
 order: 11
@@ -15,7 +15,7 @@ sources:
   - { title: "Render Properties - Output", url: "https://docs.lightwave3d.com/2026/render-properties-output.html" }
 ---
 
-บทสุดท้ายแล้ว เราจะล้างเม็ด noise ออกจากฉากเดิม แล้วเก็บเป็นไฟล์ที่เอาไปแต่งต่อได้
+บทสุดท้ายของคอร์สพื้นฐาน เราจะล้างเม็ด noise ออกจากฉากเดิม แล้วเก็บเป็นไฟล์ที่เอาไปแต่งต่อได้
 
 {% include figure.html src="final-render/result.jpg" alt="ภาพสินค้าห้าชิ้นบนแท่นคอนกรีต เนื้อภาพเนียน" caption="ภาพจบของคอร์สนี้" %}
 
@@ -26,7 +26,7 @@ sources:
 ยิงเพิ่มก็หาย แต่เรนเดอร์นานขึ้น ที่ต้องรู้คือเพิ่มตรงไหน
 
 <aside class="analogy" markdown="1">
-<p class="mini">นึกภาพตาม</p>
+<p class="mini">นึกภาพแบบนี้</p>
 
 ไฟห้องน้ำเสีย เราเปลี่ยนหลอดในห้องน้ำ ไม่ได้เปลี่ยนทั้งบ้าน noise ก็เหมือนกัน หาห้องให้เจอก่อน
 </aside>
@@ -179,7 +179,7 @@ PNG เก็บความสว่างได้แค่ถึงขาว�
 
 ที่ยังไม่ได้ลองคือการเลือก Base Save Path เอง กับการเอา EXR ไปเปิดในโปรแกรมแต่งภาพ ส่วนไฟล์ PNG ลองกับตัวเรนเดอร์ที่ไม่เปิดหน้าจอ
 
-ไฟล์ไว้เทียบคือ `Beginner_Final.lws` ใน `assets/beginner-course/Scenes`
+ไฟล์ไว้เทียบคือ `Beginner_Final.lws` ใน `assets/beginner-course/Scenes` ตอนเปิดให้ตั้ง Content Directory ไปที่ `assets/beginner-course`
 
 <section class="key" markdown="1">
 - ดู buffer ก่อน แล้วเพิ่มเฉพาะค่าของชั้นที่มีเม็ด

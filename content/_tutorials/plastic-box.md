@@ -43,6 +43,12 @@ sources:
 
 **ควรเห็น** แผ่นสี่เหลี่ยมมุมมน ยังเป็นหน้าเดียว
 
+<aside class="danger" markdown="1">
+<p class="box-title">ลากก่อนพิมพ์ Radius เสมอ</p>
+
+ใน LightWave 2026.0 ที่เราทดสอบ ถ้าพิมพ์ Radius ตอนช่องยังเป็น 0 Modeler จะปิดตัวเอง ลากจุดจับจนช่อง Radius ไม่เป็น 0 ก่อน แล้วค่อยพิมพ์ และบันทึกไฟล์ไว้ก่อนใช้เครื่องมือนี้
+</aside>
+
 <aside class="note" markdown="1">
 <p class="box-title">ทำไมไม่ปั้นก้อนก่อน</p>
 

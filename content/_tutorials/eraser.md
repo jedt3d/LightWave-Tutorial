@@ -115,4 +115,4 @@ Chamfer ให้ขอบกว้างเท่ากันเป๊ะเห
 - ส่งไป Layout เป็น Subpatch ไม่ต้อง Freeze
 </section>
 
-ครบห้าชิ้นแล้ว พักจาก Modeler ไปใส่วัสดุใน Layout กันที่[บทพลาสติกและคอนกรีต]({{ '/tutorials/plastic-and-concrete/' | relative_url }})
+ครบห้าชิ้นแล้ว บทต่อไปพักจาก Modeler ไปใส่วัสดุใน Layout

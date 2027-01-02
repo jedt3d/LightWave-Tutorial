@@ -12,13 +12,13 @@
 <body class="{{ page.layout }}">
 <a class="skip" href="#main">ข้ามไปเนื้อหา</a>
 <header class="bar">
-  <a class="brand" href="{{ '/' | relative_url }}">{{ site.title | escape }}</a>
+  {% if page.section == 'blender' or page.layout == 'section' %}<a class="brand" href="{{ '/blender/' | relative_url }}">Blender 3D</a>{% else %}<a class="brand" href="{{ '/' | relative_url }}">{{ site.title | escape }}</a>{% endif %}
   <nav aria-label="เมนูหลัก">{% include menu.html %}<a href="{{ site.repository_url }}">GitHub</a>{% include theme-button.html %}</nav>
   <div class="progress" aria-hidden="true"></div>
 </header>
 {{ content }}
 <footer class="foot">
-  <p>เว็บนี้จัดทำโดยผู้ใช้ ไม่ใช่เว็บทางการของ LightWave Digital ดูคู่มือทางการได้ที่ <a href="https://docs.lightwave3d.com/2026/index_topic.html">docs.lightwave3d.com</a></p>
+  {% if page.section == 'blender' or page.layout == 'section' %}<p>เว็บนี้จัดทำโดยผู้ใช้ ไม่ใช่เว็บทางการของ Blender ดูคู่มือทางการได้ที่ <a href="https://docs.blender.org/manual/en/latest/">docs.blender.org</a></p>{% else %}<p>เว็บนี้จัดทำโดยผู้ใช้ ไม่ใช่เว็บทางการของ LightWave Digital ดูคู่มือทางการได้ที่ <a href="https://docs.lightwave3d.com/2026/index_topic.html">docs.lightwave3d.com</a></p>{% endif %}
   <p><a href="{{ '/feed.xml' | relative_url }}">RSS</a></p>
 </footer>
 <script src="{{ '/www/theme/app.js' | relative_url }}"></script>

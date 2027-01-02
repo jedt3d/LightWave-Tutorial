@@ -1,0 +1,22 @@
+---
+layout: default
+---
+{%- assign blender = site.tutorials | where: "section", "blender" -%}
+<main id="main">
+<header class="cover">
+  <h1>{{ page.title | escape }}</h1>
+  <p class="dek">{{ page.description | escape }}</p>
+  <p class="meta"><span>{{ blender.size }} บท</span><span>Blender 5.3</span><span>มีไฟล์ .blend ให้ทุกบท</span></p>
+</header>
+<div class="contents">
+{{ content }}
+<section>
+  <h2>บทเรียน</h2>
+  <ol>
+  {%- for doc in blender %}
+    <li><a href="{{ doc.url | relative_url }}">{% include icon.html name=doc.icon %}<div><b>{{ doc.title | escape }}</b><p>{{ doc.description | escape }}</p></div><span class="min">{% include read-time.html html=doc.content %}</span></a></li>
+  {%- endfor %}
+  </ol>
+</section>
+</div>
+</main>

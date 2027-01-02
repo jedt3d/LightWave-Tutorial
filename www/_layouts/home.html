@@ -15,7 +15,7 @@ layout: default
 <section>
   <h2>อ่านก่อนเริ่ม</h2>
   <ol>
-  {%- for doc in site.tutorials -%}{%- unless doc.lesson %}
+  {%- for doc in site.tutorials -%}{%- unless doc.lesson or doc.section %}
     <li><a href="{{ doc.url | relative_url }}">{% include icon.html name=doc.icon %}<div><b>{{ doc.title | escape }}</b><p>{{ doc.description | escape }}</p></div><span class="min">{% include read-time.html html=doc.content %}</span></a></li>
   {%- endunless -%}{%- endfor %}
   </ol>
@@ -31,5 +31,15 @@ layout: default
   </ol>
 </section>
 {% endfor %}
+{%- assign blender = site.tutorials | where: "section", "blender" -%}
+<section>
+  <h2><a href="{{ '/blender/' | relative_url }}">Blender 3D</a></h2>
+  <p>บทเรียนแยกต่างหากสำหรับคนใช้ Blender ไม่ต้องอ่านคอร์ส LightWave มาก่อน</p>
+  <ol>
+  {%- for doc in blender %}
+    <li><a href="{{ doc.url | relative_url }}">{% include icon.html name=doc.icon %}<div><b>{{ doc.title | escape }}</b><p>{{ doc.description | escape }}</p></div><span class="min">{% include read-time.html html=doc.content %}</span></a></li>
+  {%- endfor %}
+  </ol>
+</section>
 </div>
 </main>

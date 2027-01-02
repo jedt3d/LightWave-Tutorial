@@ -1,13 +1,15 @@
 ---
 layout: default
 ---
+{%- assign before = page.previous -%}{%- if before.section != page.section -%}{%- assign before = nil -%}{%- endif -%}
+{%- assign after = page.next -%}{%- if after.section != page.section -%}{%- assign after = nil -%}{%- endif -%}
 {%- assign heads = content | split: '<h2 id="' -%}
 <main id="main">
 <header class="cover">
   <div class="cover-id">{% include icon.html name=page.icon %}<span>{% if page.lesson %}บทที่ {{ page.lesson }}{% else %}{{ page.topic | escape }}{% endif %}</span></div>
   <h1>{{ page.title | escape }}</h1>
   <p class="dek">{{ page.description | escape }}</p>
-  <p class="meta"><span>อ่านราว {% include read-time.html html=content %}</span><span>{% include date-th.html date=page.date %}</span>{% if page.lw_version %}<span>LightWave {{ page.lw_version }}</span>{% endif %}{% unless page.tested %}<span>เรียบเรียงจากคู่มือ ยังไม่ได้ลองครบทุกขั้นตอนในโปรแกรม</span>{% endunless %}</p>
+  <p class="meta"><span>อ่านราว {% include read-time.html html=content %}</span><span>{% include date-th.html date=page.date %}</span>{% if page.lw_version %}<span>LightWave {{ page.lw_version }}</span>{% endif %}{% if page.blender_version %}<span>Blender {{ page.blender_version }}</span>{% endif %}{% unless page.tested %}<span>เรียบเรียงจากคู่มือ ยังไม่ได้ลองครบทุกขั้นตอนในโปรแกรม</span>{% endunless %}</p>
 </header>
 <div class="layout">
 <nav class="toc" aria-label="หัวข้อในบทนี้">{% if heads.size > 1 %}<p class="mini">ในบทนี้</p><ol>{% for part in heads offset: 1 %}{% assign id = part | split: '"' | first %}{% assign text = part | split: '</h2>' | first | split: '>' | slice: 1, 99 | join: '>' | strip_html %}<li><a href="#{{ id }}"><span>{{ text }}</span></a></li>{% endfor %}</ol>{% endif %}</nav>
@@ -21,5 +23,5 @@ layout: default
 </footer>
 </article>
 </div>
-{% if page.previous or page.next %}<nav class="pager" aria-label="บทก่อนหน้าและบทถัดไป">{% if page.previous %}<a class="prev" href="{{ page.previous.url | relative_url }}"><span>บทก่อนหน้า</span><b>{{ page.previous.title | escape }}</b></a>{% else %}<span></span>{% endif %}{% if page.next %}<a class="next" href="{{ page.next.url | relative_url }}"><span>บทถัดไป</span><b>{{ page.next.title | escape }}</b></a>{% endif %}</nav>{% endif %}
+{% if before or after %}<nav class="pager" aria-label="บทก่อนหน้าและบทถัดไป">{% if before %}<a class="prev" href="{{ before.url | relative_url }}"><span>บทก่อนหน้า</span><b>{{ before.title | escape }}</b></a>{% else %}<span></span>{% endif %}{% if after %}<a class="next" href="{{ after.url | relative_url }}"><span>บทถัดไป</span><b>{{ after.title | escape }}</b></a>{% endif %}</nav>{% endif %}
 </main>

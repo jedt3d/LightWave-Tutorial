@@ -14,7 +14,7 @@
 | `content/images/` | ภาพประกอบบนเว็บ แยกโฟลเดอร์ตามบทความ |
 | `content/docs/` | เอกสารทำงานภายใน ไม่ขึ้นเว็บ |
 | `www/` | เว็บและ CMS (Jekyll): theme, layout, CSS, ค่าตั้ง |
-| `assets/` | โปรเจกต์ LightWave 3D หนึ่งโฟลเดอร์ต่อหนึ่งโปรเจกต์ ไฟล์ใหญ่เก็บด้วย Git LFS |
+| `assets/` | โปรเจกต์ LightWave 3D และ Blender หนึ่งโฟลเดอร์ต่อหนึ่งโปรเจกต์ (ของ Blender ลงท้ายด้วย `-blender`) ไฟล์ใหญ่เก็บด้วย Git LFS |
 
 `CLAUDE.md`, `LICENSE`, `README.md` และ `.github/` ต้องอยู่ที่ root เพราะเครื่องมือค้นหาจากตรงนั้น
 

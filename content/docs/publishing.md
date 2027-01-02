@@ -48,6 +48,18 @@ www/ (theme)            ─┘          (.github/workflows/pages.yml)
 | `image` | ไม่ | ภาพที่แสดงเมื่อแชร์ลิงก์ |
 | `sources` | ควรมี | หน้าคู่มือที่ใช้อ้างอิง |
 
+## บทเรียนในหมวด Blender 3D
+
+หมวดนี้แยกจากคอร์ส LightWave หน้ารวมอยู่ที่ `/blender/` (`www/blender.html`) ใช้ front matter แบบเดียวกัน แต่เปลี่ยนสามช่อง
+
+```yaml
+section: blender            # ย้ายบทออกจากสารบัญ LightWave ไปหมวด Blender 3D
+permalink: /blender/ชื่อบท/
+blender_version: "5.3"      # ใช้แทน lw_version
+```
+
+`order` เริ่มจาก 101 สคริปต์ที่เล่นซ้ำทุกขั้นตอนของบทอยู่ใน `assets/<project>/build_*.py` รันแล้วได้ไฟล์ `.blend` ใหม่ ถ้าแก้ตัวเลขในบทความ ให้แก้สคริปต์ให้ตรงกันแล้วรันซ้ำ
+
 ยังไม่พร้อมขึ้นเว็บ ให้ใส่ `published: false` แต่ repo นี้เป็น public คนอื่นยังอ่านไฟล์ต้นฉบับบน GitHub ได้
 
 ## ใส่ภาพ

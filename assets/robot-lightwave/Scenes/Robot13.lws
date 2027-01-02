@@ -1410,7 +1410,7 @@ NumChannels 9
 Channel 0
 { Envelope
   1
-  Key -0.0020000000949949026108 0 0 0 0 0 0 0 0
+  Key -0.00019999999494757503271 0 0 0 0 0 0 0 0
   Behaviors 1 1
 }
 Channel 1
@@ -1440,7 +1440,7 @@ Channel 4
 Channel 5
 { Envelope
   1
-  Key 0 0 0 0 0 0 0 0 0
+  Key -0.069813169538974761963 0 0 0 0 0 0 0 0
   Behaviors 1 1
 }
 Channel 6
@@ -1707,7 +1707,7 @@ NumChannels 9
 Channel 0
 { Envelope
   1
-  Key 0.0026000000070780515671 0 0 0 0 0 0 0 0
+  Key 0.00039999998989515006542 0 0 0 0 0 0 0 0
   Behaviors 1 1
 }
 Channel 1
@@ -1737,19 +1737,19 @@ Channel 4
 Channel 5
 { Envelope
   1
-  Key -0.01047197636216878891 0 0 0 0 0 0 0 0
+  Key 0.059341195970773696899 0 0 0 0 0 0 0 0
   Behaviors 1 1
 }
 Channel 6
 { Envelope
   1
-  Key 0.99999988079071044922 0 0 0 0 0 0 0 0
+  Key 0.99999994039535522461 0 0 0 0 0 0 0 0
   Behaviors 1 1
 }
 Channel 7
 { Envelope
   1
-  Key 0.99999988079071044922 0 0 0 0 0 0 0 0
+  Key 0.99999994039535522461 0 0 0 0 0 0 0 0
   Behaviors 1 1
 }
 Channel 8
@@ -2047,7 +2047,7 @@ Channel 6
 Channel 7
 { Envelope
   1
-  Key 1.0000001192092895508 0 0 0 0 0 0 0 0
+  Key 1 0 0 0 0 0 0 0 0
   Behaviors 1 1
 }
 Channel 8
@@ -2345,7 +2345,7 @@ Channel 6
 Channel 7
 { Envelope
   1
-  Key 1.0000001192092895508 0 0 0 0 0 0 0 0
+  Key 1 0 0 0 0 0 0 0 0
   Behaviors 1 1
 }
 Channel 8
@@ -2601,13 +2601,13 @@ NumChannels 9
 Channel 0
 { Envelope
   1
-  Key 0 0 0 0 0 0 0 0 0
+  Key 0.0012000000569969415665 0 0 0 0 0 0 0 0
   Behaviors 1 1
 }
 Channel 1
 { Envelope
   1
-  Key 0.046000000089406967163 0 0 0 0 0 0 0 0
+  Key 0.046500001102685928345 0 0 0 0 0 0 0 0
   Behaviors 1 1
 }
 Channel 2
@@ -2631,19 +2631,19 @@ Channel 4
 Channel 5
 { Envelope
   1
-  Key 0 0 0 0 0 0 0 0 0
+  Key 0.069813169538974761963 0 0 0 0 0 0 0 0
   Behaviors 1 1
 }
 Channel 6
 { Envelope
   1
-  Key 0.99999988079071044922 0 0 0 0 0 0 0 0
+  Key 0.99999994039535522461 0 0 0 0 0 0 0 0
   Behaviors 1 1
 }
 Channel 7
 { Envelope
   1
-  Key 0.99999988079071044922 0 0 0 0 0 0 0 0
+  Key 0.99999994039535522461 0 0 0 0 0 0 0 0
   Behaviors 1 1
 }
 Channel 8
@@ -2899,13 +2899,13 @@ NumChannels 9
 Channel 0
 { Envelope
   1
-  Key 0.01799999922513961792 0 0 0 0 0 0 0 0
+  Key 0.018300000578165054321 0 0 0 0 0 0 0 0
   Behaviors 1 1
 }
 Channel 1
 { Envelope
   1
-  Key 0.068499997258186340332 0 0 0 0 0 0 0 0
+  Key 0.067800000309944152832 0 0 0 0 0 0 0 0
   Behaviors 1 1
 }
 Channel 2
@@ -2917,31 +2917,31 @@ Channel 2
 Channel 3
 { Envelope
   1
-  Key 0 0 0 0 0 0 0 0 0
+  Key 0.040142573416233062744 0 0 0 0 0 0 0 0
   Behaviors 1 1
 }
 Channel 4
 { Envelope
   1
-  Key 0.069813169538974761963 0 0 0 0 0 0 0 0
+  Key 0.068067841231822967529 0 0 0 0 0 0 0 0
   Behaviors 1 1
 }
 Channel 5
 { Envelope
   1
-  Key 0.17453292012214660645 0 0 0 0 0 0 0 0
+  Key 0.29670596122741699219 0 0 0 0 0 0 0 0
   Behaviors 1 1
 }
 Channel 6
 { Envelope
   1
-  Key 0.99999988079071044922 0 0 0 0 0 0 0 0
+  Key 0.99999994039535522461 0 0 0 0 0 0 0 0
   Behaviors 1 1
 }
 Channel 7
 { Envelope
   1
-  Key 0.99999988079071044922 0 0 0 0 0 0 0 0
+  Key 0.99999994039535522461 0 0 0 0 0 0 0 0
   Behaviors 1 1
 }
 Channel 8
@@ -3197,13 +3197,13 @@ NumChannels 9
 Channel 0
 { Envelope
   1
-  Key -0.01799999922513961792 0 0 0 0 0 0 0 0
+  Key -0.017500000074505805969 0 0 0 0 0 0 0 0
   Behaviors 1 1
 }
 Channel 1
 { Envelope
   1
-  Key 0.068499997258186340332 0 0 0 0 0 0 0 0
+  Key 0.065399996936321258545 0 0 0 0 0 0 0 0
   Behaviors 1 1
 }
 Channel 2
@@ -3215,31 +3215,31 @@ Channel 2
 Channel 3
 { Envelope
   1
-  Key 0 0 0 0 0 0 0 0 0
+  Key -0.040142573416233062744 0 0 0 0 0 0 0 0
   Behaviors 1 1
 }
 Channel 4
 { Envelope
   1
-  Key -0.069813169538974761963 0 0 0 0 0 0 0 0
+  Key -0.068067841231822967529 0 0 0 0 0 0 0 0
   Behaviors 1 1
 }
 Channel 5
 { Envelope
   1
-  Key -0.22689279913902282715 0 0 0 0 0 0 0 0
+  Key -0.19198621809482574463 0 0 0 0 0 0 0 0
   Behaviors 1 1
 }
 Channel 6
 { Envelope
   1
-  Key 0.99999988079071044922 0 0 0 0 0 0 0 0
+  Key 0.99999994039535522461 0 0 0 0 0 0 0 0
   Behaviors 1 1
 }
 Channel 7
 { Envelope
   1
-  Key 0.99999988079071044922 0 0 0 0 0 0 0 0
+  Key 0.99999994039535522461 0 0 0 0 0 0 0 0
   Behaviors 1 1
 }
 Channel 8
@@ -3495,13 +3495,13 @@ NumChannels 9
 Channel 0
 { Envelope
   1
-  Key 0.018500000238418579102 0 0 0 0 0 0 0 0
+  Key 0.017300000414252281189 0 0 0 0 0 0 0 0
   Behaviors 1 1
 }
 Channel 1
 { Envelope
   1
-  Key 0.042500000447034835815 0 0 0 0 0 0 0 0
+  Key 0.041999999433755874634 0 0 0 0 0 0 0 0
   Behaviors 1 1
 }
 Channel 2
@@ -3531,13 +3531,13 @@ Channel 5
 Channel 6
 { Envelope
   1
-  Key 0.99999994039535522461 0 0 0 0 0 0 0 0
+  Key 1 0 0 0 0 0 0 0 0
   Behaviors 1 1
 }
 Channel 7
 { Envelope
   1
-  Key 0.99999994039535522461 0 0 0 0 0 0 0 0
+  Key 1 0 0 0 0 0 0 0 0
   Behaviors 1 1
 }
 Channel 8
@@ -3829,7 +3829,7 @@ Channel 5
 Channel 6
 { Envelope
   1
-  Key 1.0000001192092895508 0 0 0 0 0 0 0 0
+  Key 1.0000002384185791016 0 0 0 0 0 0 0 0
   Behaviors 1 1
 }
 Channel 7
@@ -4091,13 +4091,13 @@ NumChannels 9
 Channel 0
 { Envelope
   1
-  Key -0.01799999922513961792 0 0 0 0 0 0 0 0
+  Key -0.018600000068545341492 0 0 0 0 0 0 0 0
   Behaviors 1 1
 }
 Channel 1
 { Envelope
   1
-  Key 0.042500000447034835815 0 0 0 0 0 0 0 0
+  Key 0.041999999433755874634 0 0 0 0 0 0 0 0
   Behaviors 1 1
 }
 Channel 2
@@ -4127,13 +4127,13 @@ Channel 5
 Channel 6
 { Envelope
   1
-  Key 0.99999994039535522461 0 0 0 0 0 0 0 0
+  Key 1 0 0 0 0 0 0 0 0
   Behaviors 1 1
 }
 Channel 7
 { Envelope
   1
-  Key 0.99999994039535522461 0 0 0 0 0 0 0 0
+  Key 1 0 0 0 0 0 0 0 0
   Behaviors 1 1
 }
 Channel 8
@@ -4431,7 +4431,7 @@ Channel 6
 Channel 7
 { Envelope
   1
-  Key 1.0000002384185791016 0 0 0 0 0 0 0 0
+  Key 1.0000003576278686523 0 0 0 0 0 0 0 0
   Behaviors 1 1
 }
 Channel 8
@@ -5466,49 +5466,49 @@ NumChannels 9
 Channel 0
 { Envelope
   1
-  Key -0.25779999999999997362 0 0 0 0 0 0 0 0
+  Key -0.2670000000000000151 0 0 0 0 0 0 0 0
   Behaviors 1 1
 }
 Channel 1
 { Envelope
   1
-  Key 0.044999999999999998335 0 0 0 0 0 0 0 0
+  Key 0.048199999999999999789 0 0 0 0 0 0 0 0
   Behaviors 1 1
 }
 Channel 2
 { Envelope
   1
-  Key -0.3276999999999999913 0 0 0 0 0 0 0 0
+  Key -0.32019999999999998463 0 0 0 0 0 0 0 0
   Behaviors 1 1
 }
 Channel 3
 { Envelope
   1
-  Key 0.67195176199999995248 0 0 0 0 0 0 0 0
+  Key 0.72780229799999995866 0 0 0 0 0 0 0 0
   Behaviors 1 1
 }
 Channel 4
 { Envelope
   1
-  Key -0.075049157800000002028 0 0 0 0 0 0 0 0
+  Key -0.087266462599999997107 0 0 0 0 0 0 0 0
   Behaviors 1 1
 }
 Channel 5
 { Envelope
   1
-  Key 0 0 0 0 0 0 0 0 0
+  Key -0.13089969400000001087 0 0 0 0 0 0 0 0
   Behaviors 1 1
 }
 Channel 6
 { Envelope
   1
-  Key 0.01799999999999999864 0 0 0 0 0 0 0 0
+  Key 0.01200000000000000025 0 0 0 0 0 0 0 0
   Behaviors 1 1
 }
 Channel 7
 { Envelope
   1
-  Key 0.02999999999999999889 0 0 0 0 0 0 0 0
+  Key 0.025000000000000001388 0 0 0 0 0 0 0 0
   Behaviors 1 1
 }
 Channel 8
@@ -5537,7 +5537,7 @@ SplineFit 0
 IKInitialState 0
 UseIKChainValues 1
 LightColor 0.501961 0.721569 1
-LightIntensity 0.0035
+LightIntensity 0.003
 VolumetricLighting 1
 VolumetricSamples 2
 VolumetricIntensity 1
@@ -5619,49 +5619,49 @@ NumChannels 9
 Channel 0
 { Envelope
   1
-  Key -0.27419999999999999929 0 0 0 0 0 0 0 0
+  Key -0.27820000000000000284 0 0 0 0 0 0 0 0
   Behaviors 1 1
 }
 Channel 1
 { Envelope
   1
-  Key 0.044999999999999998335 0 0 0 0 0 0 0 0
+  Key 0.048800000000000003098 0 0 0 0 0 0 0 0
   Behaviors 1 1
 }
 Channel 2
 { Envelope
   1
-  Key -0.31450000000000000178 0 0 0 0 0 0 0 0
+  Key -0.31130000000000002114 0 0 0 0 0 0 0 0
   Behaviors 1 1
 }
 Channel 3
 { Envelope
   1
-  Key 0.67195176199999995248 0 0 0 0 0 0 0 0
+  Key 0.72780229799999995866 0 0 0 0 0 0 0 0
   Behaviors 1 1
 }
 Channel 4
 { Envelope
   1
-  Key -0.075049157800000002028 0 0 0 0 0 0 0 0
+  Key -0.087266462599999997107 0 0 0 0 0 0 0 0
   Behaviors 1 1
 }
 Channel 5
 { Envelope
   1
-  Key 0 0 0 0 0 0 0 0 0
+  Key -0.13089969400000001087 0 0 0 0 0 0 0 0
   Behaviors 1 1
 }
 Channel 6
 { Envelope
   1
-  Key 0.01799999999999999864 0 0 0 0 0 0 0 0
+  Key 0.01200000000000000025 0 0 0 0 0 0 0 0
   Behaviors 1 1
 }
 Channel 7
 { Envelope
   1
-  Key 0.02999999999999999889 0 0 0 0 0 0 0 0
+  Key 0.025000000000000001388 0 0 0 0 0 0 0 0
   Behaviors 1 1
 }
 Channel 8
@@ -5690,7 +5690,7 @@ SplineFit 0
 IKInitialState 0
 UseIKChainValues 1
 LightColor 0.501961 0.721569 1
-LightIntensity 0.0035
+LightIntensity 0.003
 VolumetricLighting 1
 VolumetricSamples 2
 VolumetricIntensity 1

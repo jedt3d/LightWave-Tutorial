@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 172" font-family="sans-serif" role="img"><title>Scratch mask</title><rect width="100%" height="100%" fill="#f6f4ef"/>
+<path d="M162 63C190 63 196 63 225 63" fill="none" stroke="#c2410c" stroke-width="2"/>
+<path d="M162 142C190 142 196 82 225 82" fill="none" stroke="#c2410c" stroke-width="2"/>
+<path d="M375 63C403 63 409 63 438 63" fill="none" stroke="#c2410c" stroke-width="2"/>
+<g><rect x="12" y="14" width="150" height="65" rx="6" fill="#fff" stroke="#1f3a53" stroke-width="1.5"/><path d="M12 50h150v-30a6 6 0 0 0-6-6h-138a6 6 0 0 0-6 6z" fill="#c9d6e2"/><text x="21" y="30" font-size="14" font-weight="700" fill="#1b1b1b">ScratchNoise</text><text x="21" y="45" font-size="11" fill="#55595e">Turbulence</text>
+<circle cx="162" cy="63" r="4" fill="#c2410c"/><text x="153" y="67" font-size="12" text-anchor="end" fill="#333">Alpha</text>
+</g>
+<g><rect x="12" y="93" width="150" height="65" rx="6" fill="#fff" stroke="#1f3a53" stroke-width="1.5"/><path d="M12 129h150v-30a6 6 0 0 0-6-6h-138a6 6 0 0 0-6 6z" fill="#c9d6e2"/><text x="21" y="109" font-size="14" font-weight="700" fill="#1b1b1b">ScratchArea</text><text x="21" y="124" font-size="11" fill="#55595e">Turbulence</text>
+<circle cx="162" cy="142" r="4" fill="#c2410c"/><text x="153" y="146" font-size="12" text-anchor="end" fill="#333">Alpha</text>
+</g>
+<g><rect x="225" y="14" width="150" height="84" rx="6" fill="#fff" stroke="#1f3a53" stroke-width="1.5"/><path d="M225 50h150v-30a6 6 0 0 0-6-6h-138a6 6 0 0 0-6 6z" fill="#c9d6e2"/><text x="234" y="30" font-size="14" font-weight="700" fill="#1b1b1b">ScratchAdd</text><text x="234" y="45" font-size="11" fill="#55595e">Add</text>
+<circle cx="225" cy="63" r="4" fill="#c2410c"/><text x="234" y="67" font-size="12" text-anchor="start" fill="#333">A</text>
+<circle cx="225" cy="82" r="4" fill="#c2410c"/><text x="234" y="86" font-size="12" text-anchor="start" fill="#333">B</text>
+<circle cx="375" cy="63" r="4" fill="#c2410c"/><text x="366" y="67" font-size="12" text-anchor="end" fill="#333">Result</text>
+</g>
+<g><rect x="438" y="14" width="150" height="65" rx="6" fill="#fff" stroke="#1f3a53" stroke-width="1.5"/><path d="M438 50h150v-30a6 6 0 0 0-6-6h-138a6 6 0 0 0-6 6z" fill="#c9d6e2"/><text x="447" y="30" font-size="14" font-weight="700" fill="#1b1b1b">ScratchMask</text><text x="447" y="45" font-size="11" fill="#55595e">Gradient</text>
+<circle cx="438" cy="63" r="4" fill="#c2410c"/><text x="447" y="67" font-size="12" text-anchor="start" fill="#333">Input</text>
+</g>
+</svg>

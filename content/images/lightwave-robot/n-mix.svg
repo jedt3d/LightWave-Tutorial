@@ -1,39 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 251" font-family="sans-serif" role="img"><title>Paint</title><rect width="100%" height="100%" fill="#f6f4ef"/>
-<path d="M138 63C162 63 140 63 164 63" fill="none" stroke="#c2410c" stroke-width="2"/>
-<path d="M290 63C314 63 293 63 317 63" fill="none" stroke="#c2410c" stroke-width="2"/>
-<path d="M138 142C218 142 236 82 317 82" fill="none" stroke="#c2410c" stroke-width="2"/>
-<path d="M138 221C218 221 236 101 317 101" fill="none" stroke="#c2410c" stroke-width="2"/>
-<path d="M443 63C467 63 445 63 469 63" fill="none" stroke="#c2410c" stroke-width="2"/>
-<path d="M443 180C467 180 445 82 469 82" fill="none" stroke="#c2410c" stroke-width="2"/>
-<path d="M595 63C619 63 598 63 622 63" fill="none" stroke="#c2410c" stroke-width="2"/>
-<g><rect x="12" y="14" width="126" height="65" rx="6" fill="#fff" stroke="#1f3a53" stroke-width="1.5"/><path d="M12 50h126v-30a6 6 0 0 0-6-6h-114a6 6 0 0 0-6 6z" fill="#c9d6e2"/><text x="21" y="30" font-size="14" font-weight="700" fill="#1b1b1b">GrimeMask</text><text x="21" y="45" font-size="11" fill="#55595e">Gradient</text>
-<circle cx="138" cy="63" r="4" fill="#c2410c"/><text x="129" y="67" font-size="12" text-anchor="end" fill="#333">Color</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 335" font-family="sans-serif" role="img"><title>Paint</title><rect width="100%" height="100%" fill="#f6f4ef"/>
+<path d="M136 63C160 63 130 63 154 63" fill="none" stroke="#c2410c" stroke-width="2"/>
+<path d="M278 63C302 63 272 63 296 63" fill="none" stroke="#c2410c" stroke-width="2"/>
+<path d="M136 221C208 221 224 82 296 82" fill="none" stroke="#c2410c" stroke-width="2"/>
+<path d="M136 142C208 142 224 101 296 101" fill="none" stroke="#c2410c" stroke-width="2"/>
+<path d="M420 63C444 63 415 188 439 188" fill="none" stroke="#c2410c" stroke-width="2"/>
+<path d="M136 221C272 221 302 207 439 207" fill="none" stroke="#c2410c" stroke-width="2"/>
+<path d="M136 300C272 300 302 226 439 226" fill="none" stroke="#c2410c" stroke-width="2"/>
+<path d="M563 188C587 188 557 188 581 188" fill="none" stroke="#c2410c" stroke-width="2"/>
+<path d="M563 305C587 305 557 207 581 207" fill="none" stroke="#c2410c" stroke-width="2"/>
+<path d="M705 188C729 188 700 188 724 188" fill="none" stroke="#c2410c" stroke-width="2"/>
+<g><rect x="12" y="14" width="124" height="65" rx="6" fill="#fff" stroke="#1f3a53" stroke-width="1.5"/><path d="M12 50h124v-30a6 6 0 0 0-6-6h-112a6 6 0 0 0-6 6z" fill="#c9d6e2"/><text x="21" y="30" font-size="14" font-weight="700" fill="#1b1b1b">GrimeMask</text><text x="21" y="45" font-size="11" fill="#55595e">Gradient</text>
+<circle cx="136" cy="63" r="4" fill="#c2410c"/><text x="127" y="67" font-size="12" text-anchor="end" fill="#333">Color</text>
 </g>
-<g><rect x="12" y="93" width="126" height="65" rx="6" fill="#fff" stroke="#1f3a53" stroke-width="1.5"/><path d="M12 129h126v-30a6 6 0 0 0-6-6h-114a6 6 0 0 0-6 6z" fill="#c9d6e2"/><text x="21" y="109" font-size="14" font-weight="700" fill="#1b1b1b">ChipColor</text><text x="21" y="124" font-size="11" fill="#55595e">Turbulence</text>
-<circle cx="138" cy="142" r="4" fill="#c2410c"/><text x="129" y="146" font-size="12" text-anchor="end" fill="#333">Color</text>
+<g><rect x="12" y="93" width="124" height="65" rx="6" fill="#fff" stroke="#1f3a53" stroke-width="1.5"/><path d="M12 129h124v-30a6 6 0 0 0-6-6h-112a6 6 0 0 0-6 6z" fill="#c9d6e2"/><text x="21" y="109" font-size="14" font-weight="700" fill="#1b1b1b">ChipMask</text><text x="21" y="124" font-size="11" fill="#55595e">Gradient</text>
+<circle cx="136" cy="142" r="4" fill="#c2410c"/><text x="127" y="146" font-size="12" text-anchor="end" fill="#333">Color</text>
 </g>
-<g><rect x="12" y="172" width="126" height="65" rx="6" fill="#fff" stroke="#1f3a53" stroke-width="1.5"/><path d="M12 208h126v-30a6 6 0 0 0-6-6h-114a6 6 0 0 0-6 6z" fill="#c9d6e2"/><text x="21" y="188" font-size="14" font-weight="700" fill="#1b1b1b">ChipMask</text><text x="21" y="203" font-size="11" fill="#55595e">Gradient</text>
-<circle cx="138" cy="221" r="4" fill="#c2410c"/><text x="129" y="225" font-size="12" text-anchor="end" fill="#333">Color</text>
+<g><rect x="12" y="172" width="124" height="65" rx="6" fill="#fff" stroke="#1f3a53" stroke-width="1.5"/><path d="M12 208h124v-30a6 6 0 0 0-6-6h-112a6 6 0 0 0-6 6z" fill="#c9d6e2"/><text x="21" y="188" font-size="14" font-weight="700" fill="#1b1b1b">ChipColor</text><text x="21" y="203" font-size="11" fill="#55595e">Turbulence</text>
+<circle cx="136" cy="221" r="4" fill="#c2410c"/><text x="127" y="225" font-size="12" text-anchor="end" fill="#333">Color</text>
 </g>
-<g><rect x="164" y="14" width="126" height="65" rx="6" fill="#fff" stroke="#1f3a53" stroke-width="1.5"/><path d="M164 50h126v-30a6 6 0 0 0-6-6h-114a6 6 0 0 0-6 6z" fill="#c9d6e2"/><text x="173" y="30" font-size="14" font-weight="700" fill="#1b1b1b">Dirty</text><text x="173" y="45" font-size="11" fill="#55595e">Mixer</text>
-<circle cx="164" cy="63" r="4" fill="#c2410c"/><text x="173" y="67" font-size="12" text-anchor="start" fill="#333">Opacity</text>
-<circle cx="290" cy="63" r="4" fill="#c2410c"/><text x="281" y="67" font-size="12" text-anchor="end" fill="#333">Color</text>
+<g><rect x="12" y="251" width="124" height="65" rx="6" fill="#fff" stroke="#1f3a53" stroke-width="1.5"/><path d="M12 287h124v-30a6 6 0 0 0-6-6h-112a6 6 0 0 0-6 6z" fill="#c9d6e2"/><text x="21" y="267" font-size="14" font-weight="700" fill="#1b1b1b">ScratchMask</text><text x="21" y="282" font-size="11" fill="#55595e">Gradient</text>
+<circle cx="136" cy="300" r="4" fill="#c2410c"/><text x="127" y="304" font-size="12" text-anchor="end" fill="#333">Color</text>
 </g>
-<g><rect x="317" y="14" width="126" height="103" rx="6" fill="#fff" stroke="#1f3a53" stroke-width="1.5"/><path d="M317 50h126v-30a6 6 0 0 0-6-6h-114a6 6 0 0 0-6 6z" fill="#c9d6e2"/><text x="326" y="30" font-size="14" font-weight="700" fill="#1b1b1b">Chipped</text><text x="326" y="45" font-size="11" fill="#55595e">Mixer</text>
-<circle cx="317" cy="63" r="4" fill="#c2410c"/><text x="326" y="67" font-size="12" text-anchor="start" fill="#333">Bg Color</text>
-<circle cx="317" cy="82" r="4" fill="#c2410c"/><text x="326" y="86" font-size="12" text-anchor="start" fill="#333">Fg Color</text>
-<circle cx="317" cy="101" r="4" fill="#c2410c"/><text x="326" y="105" font-size="12" text-anchor="start" fill="#333">Opacity</text>
-<circle cx="443" cy="63" r="4" fill="#c2410c"/><text x="434" y="67" font-size="12" text-anchor="end" fill="#333">Color</text>
+<g><rect x="154" y="14" width="124" height="65" rx="6" fill="#fff" stroke="#1f3a53" stroke-width="1.5"/><path d="M154 50h124v-30a6 6 0 0 0-6-6h-112a6 6 0 0 0-6 6z" fill="#c9d6e2"/><text x="163" y="30" font-size="14" font-weight="700" fill="#1b1b1b">Dirty</text><text x="163" y="45" font-size="11" fill="#55595e">Mixer</text>
+<circle cx="154" cy="63" r="4" fill="#c2410c"/><text x="163" y="67" font-size="12" text-anchor="start" fill="#333">Opacity</text>
+<circle cx="278" cy="63" r="4" fill="#c2410c"/><text x="269" y="67" font-size="12" text-anchor="end" fill="#333">Color</text>
 </g>
-<g><rect x="317" y="131" width="126" height="65" rx="6" fill="#fff" stroke="#1f3a53" stroke-width="1.5"/><path d="M317 167h126v-30a6 6 0 0 0-6-6h-114a6 6 0 0 0-6 6z" fill="#c9d6e2"/><text x="326" y="147" font-size="14" font-weight="700" fill="#1b1b1b">Edge</text><text x="326" y="162" font-size="11" fill="#55595e">EdgeShader</text>
-<circle cx="443" cy="180" r="4" fill="#c2410c"/><text x="434" y="184" font-size="12" text-anchor="end" fill="#333">Normal</text>
+<g><rect x="296" y="14" width="124" height="103" rx="6" fill="#fff" stroke="#1f3a53" stroke-width="1.5"/><path d="M296 50h124v-30a6 6 0 0 0-6-6h-112a6 6 0 0 0-6 6z" fill="#c9d6e2"/><text x="305" y="30" font-size="14" font-weight="700" fill="#1b1b1b">Chipped</text><text x="305" y="45" font-size="11" fill="#55595e">Mixer</text>
+<circle cx="296" cy="63" r="4" fill="#c2410c"/><text x="305" y="67" font-size="12" text-anchor="start" fill="#333">Bg Color</text>
+<circle cx="296" cy="82" r="4" fill="#c2410c"/><text x="305" y="86" font-size="12" text-anchor="start" fill="#333">Fg Color</text>
+<circle cx="296" cy="101" r="4" fill="#c2410c"/><text x="305" y="105" font-size="12" text-anchor="start" fill="#333">Opacity</text>
+<circle cx="420" cy="63" r="4" fill="#c2410c"/><text x="411" y="67" font-size="12" text-anchor="end" fill="#333">Color</text>
 </g>
-<g><rect x="469" y="14" width="126" height="84" rx="6" fill="#fff" stroke="#1f3a53" stroke-width="1.5"/><path d="M469 50h126v-30a6 6 0 0 0-6-6h-114a6 6 0 0 0-6 6z" fill="#c9d6e2"/><text x="478" y="30" font-size="14" font-weight="700" fill="#1b1b1b">Principled BSDF</text><text x="478" y="45" font-size="11" fill="#55595e">material</text>
-<circle cx="469" cy="63" r="4" fill="#c2410c"/><text x="478" y="67" font-size="12" text-anchor="start" fill="#333">Color</text>
-<circle cx="469" cy="82" r="4" fill="#c2410c"/><text x="478" y="86" font-size="12" text-anchor="start" fill="#333">Normal</text>
-<circle cx="595" cy="63" r="4" fill="#c2410c"/><text x="586" y="67" font-size="12" text-anchor="end" fill="#333">Material</text>
+<g><rect x="439" y="139" width="124" height="103" rx="6" fill="#fff" stroke="#1f3a53" stroke-width="1.5"/><path d="M439 175h124v-30a6 6 0 0 0-6-6h-112a6 6 0 0 0-6 6z" fill="#c9d6e2"/><text x="448" y="155" font-size="14" font-weight="700" fill="#1b1b1b">Scratched</text><text x="448" y="170" font-size="11" fill="#55595e">Mixer</text>
+<circle cx="439" cy="188" r="4" fill="#c2410c"/><text x="448" y="192" font-size="12" text-anchor="start" fill="#333">Bg Color</text>
+<circle cx="439" cy="207" r="4" fill="#c2410c"/><text x="448" y="211" font-size="12" text-anchor="start" fill="#333">Fg Color</text>
+<circle cx="439" cy="226" r="4" fill="#c2410c"/><text x="448" y="230" font-size="12" text-anchor="start" fill="#333">Opacity</text>
+<circle cx="563" cy="188" r="4" fill="#c2410c"/><text x="554" y="192" font-size="12" text-anchor="end" fill="#333">Color</text>
 </g>
-<g><rect x="622" y="14" width="126" height="65" rx="6" fill="#fff" stroke="#1f3a53" stroke-width="1.5"/><path d="M622 50h126v-30a6 6 0 0 0-6-6h-114a6 6 0 0 0-6 6z" fill="#c9d6e2"/><text x="631" y="30" font-size="14" font-weight="700" fill="#1b1b1b">Surface</text><text x="631" y="45" font-size="11" fill="#55595e">Surface</text>
-<circle cx="622" cy="63" r="4" fill="#c2410c"/><text x="631" y="67" font-size="12" text-anchor="start" fill="#333">Material</text>
+<g><rect x="439" y="256" width="124" height="65" rx="6" fill="#fff" stroke="#1f3a53" stroke-width="1.5"/><path d="M439 292h124v-30a6 6 0 0 0-6-6h-112a6 6 0 0 0-6 6z" fill="#c9d6e2"/><text x="448" y="272" font-size="14" font-weight="700" fill="#1b1b1b">Edge</text><text x="448" y="287" font-size="11" fill="#55595e">EdgeShader</text>
+<circle cx="563" cy="305" r="4" fill="#c2410c"/><text x="554" y="309" font-size="12" text-anchor="end" fill="#333">Normal</text>
+</g>
+<g><rect x="581" y="139" width="124" height="84" rx="6" fill="#fff" stroke="#1f3a53" stroke-width="1.5"/><path d="M581 175h124v-30a6 6 0 0 0-6-6h-112a6 6 0 0 0-6 6z" fill="#c9d6e2"/><text x="590" y="155" font-size="14" font-weight="700" fill="#1b1b1b">Principled BSDF</text><text x="590" y="170" font-size="11" fill="#55595e">material</text>
+<circle cx="581" cy="188" r="4" fill="#c2410c"/><text x="590" y="192" font-size="12" text-anchor="start" fill="#333">Color</text>
+<circle cx="581" cy="207" r="4" fill="#c2410c"/><text x="590" y="211" font-size="12" text-anchor="start" fill="#333">Normal</text>
+<circle cx="705" cy="188" r="4" fill="#c2410c"/><text x="696" y="192" font-size="12" text-anchor="end" fill="#333">Material</text>
+</g>
+<g><rect x="724" y="139" width="124" height="65" rx="6" fill="#fff" stroke="#1f3a53" stroke-width="1.5"/><path d="M724 175h124v-30a6 6 0 0 0-6-6h-112a6 6 0 0 0-6 6z" fill="#c9d6e2"/><text x="733" y="155" font-size="14" font-weight="700" fill="#1b1b1b">Surface</text><text x="733" y="170" font-size="11" fill="#55595e">Surface</text>
+<circle cx="724" cy="188" r="4" fill="#c2410c"/><text x="733" y="192" font-size="12" text-anchor="start" fill="#333">Material</text>
 </g>
 </svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 540" font-family="sans-serif" role="img"><title>Plan of lights and camera, seen from above</title><rect width="100%" height="100%" fill="#f6f4ef"/>
+<rect x="324.0" y="174.8" width="72.0" height="50.4" fill="#c9c5bb" stroke="#1f3a53" stroke-width="2"/>
+<path d="M131.5 252.9 L192.5 363.1 L376.2 200.0 L343.8 200.0 Z" fill="#f5c45a" fill-opacity=".28"/><path d="M131.5 252.9 L192.5 363.1" stroke="#c2410c" stroke-width="7"/>
+<path d="M551.1 110.5 L528.9 73.5 L376.2 200.0 L343.8 200.0 Z" fill="#f5c45a" fill-opacity=".28"/><path d="M551.1 110.5 L528.9 73.5" stroke="#c2410c" stroke-width="7"/>
+<path d="M450.0 74.0 L270.0 74.0 L376.2 200.0 L343.8 200.0 Z" fill="#f5c45a" fill-opacity=".28"/><path d="M450.0 74.0 L270.0 74.0" stroke="#c2410c" stroke-width="7"/>
+<text x="148.0" y="334.0" font-size="18" font-weight="700" fill="#1b1b1b" text-anchor="end">Key</text>
+<text x="556.0" y="92.0" font-size="18" font-weight="700" fill="#1b1b1b" text-anchor="start">Rim</text>
+<text x="360.0" y="60.0" font-size="18" font-weight="700" fill="#1b1b1b" text-anchor="middle">Top</text>
+<path d="M271.8 506.0 L360.0 200.0" stroke="#1f3a53" stroke-width="2" stroke-dasharray="6 5"/><rect x="258.8" y="497.0" width="26" height="18" rx="3" fill="#1f3a53"/><text x="293.8" y="514.0" font-size="18" font-weight="700" fill="#1b1b1b">Camera</text>
+<text x="360.0" y="202.9" font-size="16" fill="#1b1b1b" text-anchor="middle">Plinth</text>
+</svg>

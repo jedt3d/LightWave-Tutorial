@@ -8,21 +8,21 @@ groups:
       - { number: 0, icon: workspace, title: ตั้งโปรแกรมให้พร้อม, dek: "ค้นคำสั่งด้วย Ctrl+Space แล้วจัดเมนู คีย์ลัด และหน้าจอให้เหมาะกับงาน" }
   - title: ปั้นโมเดล 5 ชิ้น
     lessons:
-      - { number: 1, icon: block, title: แท่นคอนกรีต, dek: "เริ่มจากกล่องหนึ่งใบ ตั้งขนาดจริง และลบมุมให้รับแสง" }
+      - { number: 1, icon: block, title: แท่นคอนกรีต, dek: "เริ่มจากกล่องหนึ่งใบ ตั้งขนาดจริง แล้วลบมุมให้รับแสง" }
       - { number: 2, icon: knob, title: ลูกบิดอะลูมิเนียม, dek: "หมุนเส้นเป็นทรงด้วย Lathe ลบขอบ แล้วเจาะร่องชี้ตำแหน่งด้วย Boolean" }
-      - { number: 3, icon: tumbler, title: แก้วน้ำ, dek: "Lathe อีกครั้ง คราวนี้ต้องมีผนังในและนอก เพราะแก้วต้องหนาจริงแสงจึงหักเหถูก" }
+      - { number: 3, icon: tumbler, title: แก้วน้ำ, dek: "Lathe อีกรอบ คราวนี้ทำทั้งผนังในและผนังนอก เพราะแก้วต้องหนาจริงแสงถึงจะหักเหถูก" }
       - { number: 4, icon: box, title: กล่องพลาสติกมีฝา, dek: "มุมโค้งแบบงานฉีดพลาสติก ใช้ Fillet Corners, Extrude และ Rounder" }
-      - { number: 5, icon: eraser, title: ยางลบ, dek: "รู้จัก Subpatch กับรูปทรงที่ง่ายที่สุด และคุมความคมของขอบด้วยเส้นตัด" }
+      - { number: 5, icon: eraser, title: ยางลบ, dek: "ลอง Subpatch กับรูปทรงที่ง่ายสุด แล้วคุมความคมของขอบด้วยเส้นตัด" }
   - title: ใส่วัสดุ
     lessons:
-      - { number: 6, icon: ball-plastic, title: พลาสติกและคอนกรีต, dek: "พื้นฐาน Principled BSDF: สี ความหยาบ เงาสะท้อน และผิวขรุขระ" }
-      - { number: 7, icon: ball-metal, title: โลหะเงาและโลหะขัดลาย, dek: "โลหะขัดเงา รอยขีดข่วนละเอียด และเงาสะท้อนแบบ anisotropic" }
-      - { number: 8, icon: ball-glass, title: แก้วและยางที่แสงซึมผ่าน, dek: "การหักเหของแก้ว และ subsurface scattering ที่ขึ้นกับขนาดจริงของชิ้นงาน" }
+      - { number: 6, icon: ball-plastic, title: พลาสติกและคอนกรีต, dek: "เปลี่ยนกล่องเป็นพลาสติกและแท่นเป็นคอนกรีต ด้วยวัสดุตัวเดียวคือ Principled BSDF" }
+      - { number: 7, icon: ball-metal, title: โลหะเงาและโลหะขัดลาย, dek: "ทำลูกบิดให้เป็นอะลูมิเนียม ขอบเงาวับ ตัวเป็นลายขัดละเอียด" }
+      - { number: 8, icon: ball-glass, title: แก้วและยางที่แสงซึมผ่าน, dek: "ทำแก้วให้แสงหักเห กับยางลบที่แสงซึมเข้าไปในเนื้อ" }
   - title: ถ่ายภาพสินค้า
     lessons:
-      - { number: 9, icon: studio, title: จัดฉาก แสง และกล้อง, dek: "วางห้าชิ้นในฉากเดียว จัดไฟแบบสตูดิโอ และเลือกระยะเลนส์" }
-      - { number: 10, icon: picture, title: Render ภาพนิ่ง, dek: "หาต้นเหตุของ noise จาก buffer แก้เฉพาะจุด แล้วบันทึกเป็น EXR" }
+      - { number: 9, icon: studio, title: จัดฉาก แสง และกล้อง, dek: "วางทั้งห้าชิ้นในฉากเดียว จัดไฟแบบสตูดิโอ แล้วเลือกเลนส์" }
+      - { number: 10, icon: picture, title: เรนเดอร์ภาพนิ่ง, dek: "หาว่า noise มาจากไหน แก้เฉพาะจุดนั้น แล้วบันทึกเป็น EXR" }
   - title: โปรเจกต์เต็มตัว
     lessons:
-      - { number: 11, icon: speaker, title: ลำโพงตั้งโต๊ะ, dek: "ประกอบลำโพง 11 ชิ้นจากแบบจริง ตะแกรง 148 รู สายไฟด้วย Cable Maker แล้วเรนเดอร์แบบ ambient occlusion" }
+      - { number: 11, icon: speaker, title: ลำโพงตั้งโต๊ะ, dek: "ทำลำโพงทั้งตัว 11 ชิ้น ตะแกรง 148 รู สายไฟด้วย Cable Maker แล้วเรนเดอร์แบบ ambient occlusion" }
       - { number: 12, icon: penholder, title: ที่เสียบปากกาสามขา, dek: "ตัดขาจากเงาสองด้าน ใช้ Chamfer กับ Text แล้ว Clone เป็นสามขาใน Layout" }

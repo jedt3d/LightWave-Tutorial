@@ -5,7 +5,7 @@ topic: โปรเจกต์เต็มตัว
 icon: speaker
 date: 2027-01-02
 lesson: 11
-order: 11
+order: 12
 permalink: /tutorials/speaker/
 lw_version: "2026.0"
 tested: true

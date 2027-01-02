@@ -5,7 +5,7 @@ topic: โปรเจกต์เต็มตัว
 icon: penholder
 date: 2027-01-02
 lesson: 12
-order: 12
+order: 13
 permalink: /tutorials/pen-holder/
 lw_version: "2026.0"
 tested: true

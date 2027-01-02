@@ -27,9 +27,10 @@ sources:
 |---|---|
 | **กล่อง** ขนาด, ตำแหน่ง | `Shift+A` > Mesh > Cube แล้วกด `N` พิมพ์ Location, Rotation และ Dimensions ในแท็บ Item จากนั้น `Ctrl+A` > Scale |
 | **ทรงกระบอก** Ø, ยาว, ตำแหน่ง | `Shift+A` > Mesh > Cylinder แล้วพิมพ์ค่าในกล่อง Adjust Last Operation มุมล่างซ้าย ช่อง Radius ใส่ครึ่งหนึ่งของ Ø |
-| **ลบมุม** | Add Modifier > Generate > Bevel ใส่ Width ตามที่บอก Segments 3 |
+| **ลบมุม** | Add Modifier > Generate > Bevel ใส่ Amount ตามที่บอก Segments 3 |
 | **เจาะด้วย** ชื่อ | Add Modifier > Generate > Boolean เลือก Difference, Object เป็นชื่อนั้น, Solver เป็น Manifold |
 | **รวมกับ** ชื่อ | เหมือนเจาะ แต่เลือก Union |
+| **`I` หรือ `E`** ค่า | กดปุ่ม คลิกยืนยัน แล้วพิมพ์ค่าใน Adjust Last Operation |
 
 ตั้งชื่อวัตถุตามที่เขียนไว้ (`F2`) และเพิ่ม modifier ตามลำดับที่อ่าน
 
@@ -38,7 +39,7 @@ sources:
 1. File > New > General แล้วลบทุกอย่างในฉาก (`A` แล้ว `X`)
 2. Scene Properties > Units ตั้ง Unit System เป็น Metric และ Length เป็น Millimeters
 3. กด `N` > View ตั้ง Clip Start เป็น 1 mm
-4. ใน Outliner สร้าง collection ชื่อ `Body`, `Leg` และ `Cutters` ไว้ใต้ Scene Collection
+4. ใน Outliner สร้าง collection ชื่อ `Body`, `Leg` และ `Cutters` ไว้ใต้ Scene Collection แล้วลบ `Collection` อันเดิมที่ว่างอยู่
 
 ก่อนเพิ่มวัตถุทุกครั้ง ให้คลิก collection ที่ถูกต้องใน Outliner ก่อน ขั้นที่ 10 จะทำซ้ำทุกอย่างที่อยู่ใน `Leg` จึงต้องไม่มีของอื่นปน
 
@@ -61,7 +62,7 @@ sources:
 
 **ร่องรอบฐาน**
 
-1. กด `Ctrl+R` รอบตัวถังสองเส้น พิมพ์ Median Z แบบ Global เป็น 33.6 และ 34.7
+1. กด `Ctrl+R` รอบตัวถังหนึ่งเส้น พิมพ์ Median Z แบบ Global เป็น 33.6 แล้วทำอีกเส้นที่ 34.7 ตัดทีละเส้น เพราะถ้าตัดพร้อมกันจะพิมพ์ค่าแยกกันไม่ได้
 2. เลือกวงหน้าแคบระหว่างสองเส้น (`Alt` คลิกในโหมดหน้า)
 3. กด `Alt+E` > Extrude Faces Along Normals พิมพ์ −1
 4. ออกจาก Edit Mode แล้ว `Ctrl+A` > Location เพื่อย้าย origin มาที่แกนกลาง
@@ -71,7 +72,7 @@ sources:
 1. คลิก `Cutters` สร้างทรงกระบอก `CUT_Pen_Holes` Ø13 ยาว 40, Vertices 64 ตำแหน่ง 0, 10.85, 54 แล้วเข้า Edit Mode เพิ่มอีกสองอันที่ −9.4, −5.43, 54 และ 9.4, −5.43, 54
 2. ที่ `Body` เจาะด้วย `CUT_Pen_Holes` แล้วลบมุม 0.6 ตามลำดับนี้ Bevel จะมนขอบรูให้ด้วย
 3. ใน `Cutters` เพิ่ม Text ตำแหน่ง 4.6, −16.13, 44.6 หมุน 90°, 0°, 5.5° ตั้งชื่อ `CUT_Number` แล้วแก้ข้อความเป็น 03
-4. ใน Object Data Properties ตั้ง Size 14, Offset −0.25, Extrude 0.6 และ Alignment เป็น Center ทั้งแนวนอนและแนวตั้ง (Middle)
+4. ใน Object Data Properties ตั้ง Size 0.014 (ช่องนี้ไม่มีหน่วย จึงพิมพ์เป็นเมตร), Offset −0.25 mm, Extrude 0.6 mm และ Alignment เป็น Center ทั้งแนวนอนและแนวตั้ง (Middle)
 5. Object > Convert > Mesh แล้วเข้า Edit Mode กด `A`, `M` > By Distance ใส่ 0.01 mm
 6. ที่ `Body` เจาะด้วย `CUT_Number` ให้อยู่ล่างสุด
 
@@ -85,7 +86,7 @@ sources:
 
 ## 4. คอ ชาม วงแหวน และปากกา
 
-สร้างใน `Body`
+เริ่มจากตัวเจาะ `CUT_Ring` ใน `Cutters` เป็นทรงกระบอก Ø25.8 ยาว 8, Vertices 96 ตำแหน่ง 0, 0, 20.9 แล้วสร้างที่เหลือใน `Body`
 
 | ชื่อ | รูปทรง | ตำแหน่ง | modifier |
 |---|---|---|---|
@@ -94,9 +95,7 @@ sources:
 | `Ring` | ทรงกระบอก Ø34 ยาว 3, Vertices 96 | 0, 0, 20.9 | เจาะด้วย `CUT_Ring` แล้วลบมุม 0.4 |
 | `Pen` | ทรงกระบอก Ø10.5 ยาว 138.8, Vertices 64 | −9.4, −5.43, 103.6 | ลบมุม 0.8 |
 
-`CUT_Ring` อยู่ใน `Cutters` เป็นทรงกระบอก Ø25.8 ยาว 8, Vertices 96 ตำแหน่ง 0, 0, 20.9
-
-**ปลอกปากกา**: ใน Edit Mode ของ `Pen` ตัด `Ctrl+R` ที่ Global Z 160 และ 161 เลือกวงหน้าระหว่างกลาง `Alt+E` > Extrude Faces Along Normals −0.3 แล้วเลือกฝาบน กด `S` `Shift+Z` พิมพ์ 0.94
+**ปลอกปากกา**: ใน Edit Mode ของ `Pen` ตัด `Ctrl+R` ที่ Global Z 160 และ 161 เลือกวงหน้าระหว่างกลาง `Alt+E` > Extrude Faces Along Normals −0.3 แล้วเลือกเฉพาะฝาบนสุดที่ Z 173 กด `S` `Shift+Z` พิมพ์ 0.94
 
 **หมุนตัวถัง**: เลือก `CUT_Pen_Holes`, `CUT_Number`, `Pen` แล้ว `Shift` คลิก `Body` เป็นตัวสุดท้าย กด `Ctrl+P` > Object (Keep Transform) จากนั้นพิมพ์ Rotation Z ของ `Body` เป็น −54° รู ตัวเลข และปากกาจะหมุนตาม
 
@@ -107,7 +106,7 @@ sources:
 เทคนิคนี้จะใช้สามครั้ง: วาดแถบครึ่งซ้ายขวา ให้ Mirror เติมอีกครึ่ง และให้ Solidify เติมความหนา
 
 1. คลิก `Leg` แล้ว `Shift+A` > Mesh > Grid ตั้ง X Subdivisions 1, Y Subdivisions 4, Size 20 mm ตำแหน่ง 0, 0, 0 ตั้งชื่อ `Leg`
-2. กด `7` มองจากบน จะเห็นห้าแถว แถวละสองจุด เข้า Edit Mode แล้วพิมพ์ตำแหน่ง Global ตามตาราง แถวที่ 1 คือแถวบนสุดในภาพ (+Y) จุดซ้ายใช้ X = 0 เสมอ จุดขวาใช้ X ในตาราง
+2. กด `Numpad 7` มองจากบน จะเห็นห้าแถว แถวละสองจุด เข้า Edit Mode แล้วพิมพ์ตำแหน่ง Global ตามตาราง แถวที่ 1 คือแถวบนสุดในภาพ (+Y) จุดซ้ายใช้ X = 0 เสมอ จุดขวาใช้ X ในตาราง
 
 | แถว | X จุดขวา | Y ทั้งคู่ | Z ทั้งคู่ |
 |---|---|---|---|
@@ -121,7 +120,7 @@ sources:
 3. เพิ่ม Mirror แกน X แล้ว Solidify ใส่ Thickness 5.2 ติ๊ก Even Thickness
 4. Object > Convert > Mesh
 5. ใน Edit Mode กด `2` เลือกขอบยาวของหน้านอก ข้างละสี่เส้น รวมแปดเส้น กด `Ctrl+B` ตั้ง Width 1.65, Segments 1
-6. เพิ่ม Bevel ใส่ Width 0.35, Segments 2, Angle 10°
+6. เพิ่ม Bevel ใส่ Amount 0.35, Segments 2, Angle 10°
 
 {% include figure.html src="blender-pen-holder/05-leg.jpg" alt="แผ่นขาสามขั้น แถบแบน แผ่นหนา และแผ่นลบมุม" caption="หลังข้อ 2 (เปิด Mirror), หลังข้อ 4 และหลังข้อ 6" %}
 
@@ -142,7 +141,7 @@ sources:
 | 3 | 4.3, −51.4, 36 | 4.65, −51.4, 36 |
 | 4 | 3.1, −50.59, 30.06 | 3.5, −50.54, 29.7 |
 
-1. `Insert` อยู่ใน `Leg`: Mirror แกน X, Solidify Thickness 2.8, Offset 0.5, Even Thickness แล้ว Bevel Width 0.7, Segments 1
+1. `Insert` อยู่ใน `Leg`: Mirror แกน X, Solidify Thickness 2.8, Offset 0.5, Even Thickness แล้ว Bevel Amount 0.7, Segments 1
 2. `CUT_Pocket` อยู่ใน `Cutters`: Mirror แกน X, Solidify Thickness 4.8, Offset 0.667, Even Thickness
 3. ที่ `Leg` เจาะด้วย `CUT_Pocket`
 
@@ -163,7 +162,7 @@ Offset ที่เป็นบวกทำให้ความหนาล้�
 2. เพิ่ม Plane `CUT_Frame` ตำแหน่ง 0, −49.16, 19.65 หมุน X 97.8° Dimensions 8.05 × 9.65 แล้ว `Ctrl+A` > Scale
 3. ใน Edit Mode กด `A` แล้ว `Ctrl+Shift+B` (ลบมุมที่จุด) Width 1.3, Segments 4
 4. กด `3` เลือกหน้าเดียวที่มี กด `I` Thickness 0.65 แล้ว `X` > Faces เหลือเป็นกรอบ
-5. ใช้ Mesh > Bisect หรือ `Ctrl+R` ตัดกรอบที่ X = 1.6 และ X = −1.6 แล้วลบหน้าที่อยู่ระหว่างกลาง เหลือเป็นวงเล็บสองข้าง
+5. กด `A` แล้ว Mesh > Bisect ลากเส้นผ่านกรอบ จากนั้นพิมพ์ใน Adjust Last Operation ให้ Plane Point X เป็น 1.6 และ Plane Normal เป็น 1, 0, 0 ทำซ้ำที่ X = −1.6 แล้วลบหน้าที่อยู่ระหว่างกลาง เหลือเป็นวงเล็บสองข้าง
 6. เพิ่ม Solidify Thickness 1, Offset 0, Even Thickness
 7. ที่ `Leg` เจาะด้วย `CUT_Panel` แล้ว `CUT_Frame`
 
@@ -175,7 +174,7 @@ Offset ที่เป็นบวกทำให้ความหนาล้�
 
 1. กล่อง `ADD_Foot` ขนาด 13 × 5.5 × 7.4 ตำแหน่ง 0, −45.75, 3.7 ใน Edit Mode เลือกหน้าล่าง กด `S` แล้วตั้ง Scale X 0.72, Y 0.7 จากนั้นลบมุม 0.4
 2. กล่อง `ADD_Heel` ขนาด 6.8 × 6.1 × 6.2 ตำแหน่ง 0, −42, 5.3 ลบมุม 0.5
-3. ทรงกระบอก `ADD_Boss` Ø8.6 ยาว 7.4, Vertices 48 ตำแหน่ง 0, −36.4, 42.6 หมุน Y 90° ใน Edit Mode เพิ่ม Cube ตั้ง Size 1 mm, Location 0, −45.5, 40 และ Scale 7.4, 2, 10 แล้วกด `A` และ Mesh > Convex Hull
+3. ทรงกระบอก `ADD_Boss` Ø8.6 ยาว 7.4, Vertices 48 ตำแหน่ง 0, −36.4, 42.6 หมุน Y 90° ใน Edit Mode เพิ่ม Cube ตั้ง Size 1 mm, Location 0, −45.5, 40 กด `S` แล้ว `Enter` พิมพ์ Scale 7.4, 2, 10 ใน Adjust Last Operation แล้วกด `A` และ Mesh > Convex Hull
 4. ทรงกระบอก `CUT_Bolts` Ø3.2 ยาว 20, Vertices 32 ตำแหน่ง 0, −36.4, 42.6 หมุน Y 90° ทำอีกอันชื่อ `low` ที่ 0, −32.4, 27.2 แล้วเลือก `low` ตามด้วย `CUT_Bolts` กด `Ctrl+J`
 5. กล่อง `CUT_Gap` ขนาด 4.4 × 20 × 12 ตำแหน่ง 0, −34.3, 42
 6. ที่ `ADD_Boss` เจาะด้วย `CUT_Gap` แล้ว `CUT_Bolts`
@@ -214,7 +213,7 @@ Offset ที่เป็นบวกทำให้ความหนาล้�
 3. ลบมุม 0.4
 4. ใน `Cutters` สร้างทรงกระบอก `CUT_Hex` Ø3.5 ยาว 4, Vertices 6 ที่ 7.9, −36.4, 42.6 หมุน Y 90° แล้วเจาะน็อตด้วยตัวนี้
 5. Object > Convert > Mesh แล้วเพิ่ม Mirror แกน X เลือก Mirror Object เป็น `Leg`
-6. กด `Alt+D` แล้ว `Esc` ตั้งชื่อ `Bolt_Lower` พิมพ์ Location 5.7, −32.4, 27.2 ถ้าตัวใหม่ไม่มี Mirror ให้เพิ่มแบบเดิม
+6. กด `Alt+D` แล้ว `Esc` ตั้งชื่อ `Bolt_Lower` พิมพ์ Location 5.7, −32.4, 27.2 Mirror ติดมาด้วยอยู่แล้ว
 
 {% include figure.html src="blender-pen-holder/09-joint.jpg" alt="ข้อต่อสองชั้นกับน็อตหัวหกเหลี่ยมและแขนโค้ง" caption="ข้อต่อหนึ่งชุด" %}
 
@@ -226,7 +225,7 @@ Offset ที่เป็นบวกทำให้ความหนาล้�
 
 ## 10. ผิวเรียบ สีดินเหนียว และอีกสองขา
 
-1. เลือก `Leg` และ `Insert` แล้ว Object > Shade Auto Smooth ที่ 20° ชิ้นอื่นทั้งหมดใน `Body` และ `Leg` ใช้ 30°
+1. เลือก `Leg` และ `Insert` แล้ว Object > Shade Auto Smooth ที่ 20° ชิ้นอื่นทั้งหมดใน `Body` และ `Leg` ใช้ 35° เพราะ Bevel สาม Segments ทำให้ขอบเอียงพอดี 30° ถ้าตั้ง 30° บางขอบจะคมบางขอบจะเรียบ
 2. ให้ material ใหม่แต่ละชิ้น แก้เฉพาะ Base Color ให้ช่อง R, G, B เท่ากัน ถ้ามีช่องว่างอยู่แล้วในรายการ ให้ใช้ช่องนั้น
 
 | ค่า | ชิ้นส่วน |
@@ -241,14 +240,14 @@ Offset ที่เป็นบวกทำให้ความหนาล้�
 3. คลิก Scene Collection แล้ว `Shift+A` > Collection Instance > `Leg` ตำแหน่ง 0, 0, 0 หมุน Z 120° ตั้งชื่อ `Leg_2`
 4. ทำอีกครั้ง หมุน Z 240° ตั้งชื่อ `Leg_3`
 
-{% include figure.html src="blender-pen-holder/10-legs.jpg" alt="ที่เสียบปากกาครบสามขา" caption="ลองแก้ Width ของ Bevel ที่ Leg แล้วดูอีกสองขาเปลี่ยนตาม" %}
+{% include figure.html src="blender-pen-holder/10-legs.jpg" alt="ที่เสียบปากกาครบสามขา" caption="ลองแก้ Amount ของ Bevel ที่ Leg แล้วดูอีกสองขาเปลี่ยนตาม" %}
 
 ## 11. เรนเดอร์ ambient occlusion
 
 Ambient occlusion คือความมืดตามซอกที่แสงรอบทิศเข้าไม่ถึง ใช้ตรวจรูปทรงก่อนลงวัสดุได้ดี วิธีนี้ใช้ฉากขาวและปิดการสะท้อนต่อ
 
-1. คลิก Scene Collection เพิ่ม Plane ขนาด 10 m เป็นพื้น ใส่ material สี 0.8
-2. เพิ่ม Camera ที่ −275.8, −473.7, 363.6 หมุน 62.15°, 0°, −30° ตั้ง Focal Length 102 mm
+1. คลิก Scene Collection เพิ่ม Plane ขนาด 10 m ที่ 0, 0, 0 เป็นพื้น ใส่ material สี 0.8
+2. เพิ่ม Camera ที่ −275.8, −473.7, 363.6 หมุน 62.15°, 0°, −30° ตั้ง Focal Length 102 mm แล้วกด `Ctrl+Numpad 0` ให้เป็นกล้องหลัก
 3. World Properties ตั้ง Color เป็นขาว (1, 1, 1) Strength 1
 4. Render Properties เลือก Cycles ตั้ง Render Max Samples 256 เปิด Denoise
 5. Light Paths > Max Bounces > Total เป็น 0

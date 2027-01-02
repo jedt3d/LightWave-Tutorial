@@ -117,7 +117,7 @@ def mirror(o, axes, about=None):
     return m
 
 
-def smooth(*names, angle=30):
+def smooth(*names, angle=35):
     """Object > Shade Auto Smooth."""
     select(*names)
     bpy.ops.object.shade_auto_smooth(angle=math.radians(angle))

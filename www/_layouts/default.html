@@ -13,7 +13,7 @@
 <a class="skip" href="#main">ข้ามไปเนื้อหา</a>
 <header class="bar">
   {% if page.section == 'blender' or page.layout == 'section' %}<a class="brand" href="{{ '/blender/' | relative_url }}">Blender 3D</a>{% else %}<a class="brand" href="{{ '/' | relative_url }}">{{ site.title | escape }}</a>{% endif %}
-  <nav aria-label="เมนูหลัก">{% include menu.html %}<a href="{{ site.repository_url }}">GitHub</a>{% include theme-button.html %}</nav>
+  <nav aria-label="เมนูหลัก">{% include menu.html %}{% if page.section == 'blender' or page.layout == 'section' %}<a href="{{ '/' | relative_url }}">LightWave</a>{% else %}<a href="{{ '/blender/' | relative_url }}">Blender</a>{% endif %}<a class="repo" href="{{ site.repository_url }}">GitHub</a>{% include theme-button.html %}</nav>
   <div class="progress" aria-hidden="true"></div>
 </header>
 {{ content }}

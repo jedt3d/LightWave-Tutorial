@@ -61,7 +61,7 @@ with Edit('Pen') as e:
     e.loop_cut(2, 160); e.loop_cut(2, 161)
     e.faces(lambda c, n, f: 160 < c.z < 161)
     bpy.ops.mesh.extrude_region_shrink_fatten(TRANSFORM_OT_shrink_fatten={'value': -.3 * MM})
-    e.faces(lambda c, n, f: n.z > .9); bpy.ops.transform.resize(value=(.94, .94, 1))
+    e.faces(lambda c, n, f: n.z > .9 and c.z > 170); bpy.ops.transform.resize(value=(.94, .94, 1))
 bevel(pen, .8)
 select('CUT_Pen_Holes', 'CUT_Number', 'Pen', 'Body'); bpy.ops.object.parent_set(type='OBJECT', keep_transform=True)
 body.rotation_euler.z = math.radians(-54)

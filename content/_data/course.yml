@@ -1,7 +1,7 @@
 # Course outline shown on the home page and in the menu.
 # A lesson becomes a link once a file in content/_tutorials/ has the same `lesson` number.
 # `icon` is a name in www/_includes/icon.html.
-facts: [โมเดล 5 ชิ้น, วัสดุ 6 แบบ, ภาพ product shot 1 ภาพ, โปรเจกต์ใหญ่ 2 ชิ้น]
+facts: [โมเดล 5 ชิ้น, วัสดุ 6 แบบ, ภาพ product shot 1 ภาพ, โปรเจกต์ใหญ่ 3 ชิ้น]
 groups:
   - title: เตรียมโปรแกรม
     lessons:
@@ -26,3 +26,4 @@ groups:
     lessons:
       - { number: 11, icon: speaker, title: ลำโพงตั้งโต๊ะ, dek: "ทำลำโพงทั้งตัว 11 ชิ้น ตะแกรง 148 รู สายไฟด้วย Cable Maker แล้วเรนเดอร์แบบ ambient occlusion" }
       - { number: 12, icon: penholder, title: ที่เสียบปากกาสามขา, dek: "ตัดขาจากเงาสองด้าน ใช้ Chamfer กับ Text แล้ว Clone เป็นสามขาใน Layout" }
+      - { number: 13, icon: robot, title: หุ่นยนต์ตัวจิ๋วสีถลอก, dek: "ปั้นหุ่นยนต์หัวโตจากรูปทรงง่ายๆ แล้วทำสีถลอก สนิม และคราบด้วยโหนดกับ weight map ไม่ใช้ไฟล์ภาพเลย" }

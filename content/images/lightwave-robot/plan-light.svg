@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 560" font-family="sans-serif" role="img"><title>แปลนไฟมองจากข้างบน</title><rect width="100%" height="100%" fill="#f6f4ef"/>
+<path d="M631.2 420.3L391.2 134.9" stroke="#2563a8" stroke-width="2" stroke-dasharray="6 5" fill="none"/>
+<path d="M391.2 134.9L200.3 346.9" stroke="#2563a8" stroke-width="2" stroke-dasharray="6 5" fill="none"/>
+<path d="M173.0 399.0L390.0 120.0" stroke="#c2410c" stroke-width="2" stroke-dasharray="6 5" fill="none"/>
+<rect x="371.4" y="105.7" width="37.2" height="28.5" rx="5" fill="#e4e0d6" stroke="#1f3a53" stroke-width="1.5"/>
+<rect x="376.4" y="131.3" width="27.3" height="5" fill="#2f7fc4"/>
+<text x="390" y="95" font-size="14" text-anchor="middle" fill="#1b1b1b" font-weight="700">หุ่น หันหน้าลงล่าง</text>
+<rect x="138.3" y="343.8" width="124.0" height="6.2" fill="#1b1b1b" stroke="#1f3a53" stroke-width="1.5" transform="rotate(41.7 200.3 346.9)"/>
+<rect x="214.4" y="312.2" width="11.2" height="5.6" fill="#9cc4ff" stroke="#1f3a53" stroke-width="1.5" transform="rotate(38.5 220.0 315.0)"/>
+<rect x="224.6" y="320.4" width="11.2" height="5.6" fill="#9cc4ff" stroke="#1f3a53" stroke-width="1.5" transform="rotate(38.5 230.2 323.2)"/>
+<rect x="64.5" y="395.9" width="217.0" height="6.2" fill="#ffd9a8" stroke="#c2410c" stroke-width="1.5" transform="rotate(37.9 173.0 399.0)"/>
+<text x="142" y="284" font-size="14" text-anchor="end" fill="#1b1b1b" font-weight="700">BlackCard</text>
+<text x="142" y="302" font-size="12" text-anchor="end" fill="#55595e" font-weight="400">สูง 160 กว้าง 200</text>
+<text x="238" y="344" font-size="14" text-anchor="start" fill="#1b1b1b" font-weight="700">Window_L, Window_R</text>
+<text x="238" y="361" font-size="12" text-anchor="start" fill="#55595e" font-weight="400">แผ่นเล็กหน้าแผ่นดำ</text>
+<text x="103" y="483" font-size="14" text-anchor="start" fill="#c2410c" font-weight="700">Key อยู่สูง 550 ส่องลงมา</text>
+<g transform="translate(631.2 420.3) rotate(-38.8)"><rect x="-14" y="-6" width="28" height="22" rx="3" fill="#34373b"/><path d="M-8 -6L-12 -18H12L8 -6z" fill="#55595e"/></g>
+<text x="607" y="456" font-size="14" text-anchor="middle" fill="#1b1b1b" font-weight="700">กล้อง</text>
+<text x="492" y="200" font-size="13" text-anchor="start" fill="#2563a8" font-weight="400">กล้องมองจอ</text>
+<text x="213" y="213" font-size="13" text-anchor="start" fill="#2563a8" font-weight="400">จอสะท้อนแผ่นดำ</text>
+</svg>

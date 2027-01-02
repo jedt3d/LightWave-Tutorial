@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" font-family="sans-serif" role="img"><title>Backdrop profile in the Right view, Z and Y in mm</title><rect width="100%" height="100%" fill="#f6f4ef"/>
+<path d="M60.0 350.0 L636.0 350.0 L636.0 38.0 L648.0 38.0 L648.0 362.0 L60.0 362.0 Z" fill="#c9d6e2" stroke="#1f3a53" stroke-width="2.5"/>
+<path d="M540.0 350.0 Q636.0 350.0 636.0 254.0" fill="none" stroke="#c2410c" stroke-width="3" stroke-dasharray="7 5"/>
+<circle cx="60.0" cy="350.0" r="4.5" fill="#c2410c"/><text x="60.0" y="342.0" font-size="17" fill="#1b1b1b" text-anchor="start"><tspan font-weight="700">1</tspan> -1500, 0</text>
+<circle cx="636.0" cy="350.0" r="4.5" fill="#c2410c"/><text x="616.0" y="384.0" font-size="17" fill="#1b1b1b" text-anchor="end"><tspan font-weight="700">2</tspan> 900, 0</text>
+<circle cx="636.0" cy="38.0" r="4.5" fill="#c2410c"/><text x="622.0" y="42.0" font-size="17" fill="#1b1b1b" text-anchor="end"><tspan font-weight="700">3</tspan> 900, 1300</text>
+<circle cx="648.0" cy="38.0" r="4.5" fill="#c2410c"/><text x="662.0" y="42.0" font-size="17" fill="#1b1b1b" text-anchor="start"><tspan font-weight="700">4</tspan> 950, 1300</text>
+<circle cx="648.0" cy="362.0" r="4.5" fill="#c2410c"/><text x="662.0" y="380.0" font-size="17" fill="#1b1b1b" text-anchor="start"><tspan font-weight="700">5</tspan> 950, -50</text>
+<circle cx="60.0" cy="362.0" r="4.5" fill="#c2410c"/><text x="60.0" y="386.0" font-size="17" fill="#1b1b1b" text-anchor="start"><tspan font-weight="700">6</tspan> -1500, -50</text>
+<text x="573.6" y="290.0" font-size="16" fill="#c2410c" text-anchor="end">Rounder 400 mm</text>
+</svg>

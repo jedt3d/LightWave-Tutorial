@@ -74,7 +74,7 @@ RiPR2 ต้องมีการ์ดจอ NVIDIA RTX 20 ขึ้นไป �
 | กล่องมีฝา | พลาสติก | Fillet Corners, Rounder |
 | ยางลบ | ยางที่แสงซึมผ่าน (subsurface scattering) | Subpatch |
 
-ทำห้าชิ้นนี้จบแล้วยังมีโปรเจกต์ใหญ่อีกสองชิ้น คือ[ลำโพงตั้งโต๊ะ]({{ '/tutorials/speaker/' | relative_url }})กับ[ที่เสียบปากกาสามขา]({{ '/tutorials/pen-holder/' | relative_url }})
+ทำห้าชิ้นนี้จบแล้วยังมีโปรเจกต์ใหญ่อีกสามชิ้น คือ[ลำโพงตั้งโต๊ะ]({{ '/tutorials/speaker/' | relative_url }}) [ที่เสียบปากกาสามขา]({{ '/tutorials/pen-holder/' | relative_url }}) และ[หุ่นยนต์ตัวจิ๋วสีถลอก]({{ '/tutorials/robot/' | relative_url }})
 
 คอร์สนี้มีแต่ของแข็งกับ subdivision แบบง่าย ยังไม่ปั้นคนหรือสัตว์ จะได้มีเวลากับวัสดุและแสงเยอะๆ
 
